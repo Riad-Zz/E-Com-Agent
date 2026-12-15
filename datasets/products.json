@@ -1,0 +1,1491 @@
+[
+    {
+        "id": "P001",
+        "name": "Logitech M170 Wireless Mouse",
+        "category": "Mouse",
+        "brand": "Logitech",
+        "price": 950,
+        "stock": 25,
+        "description": "A compact wireless mouse with a USB receiver, 2.4 GHz wireless connection, and comfortable design.",
+        "tags": [
+            "wireless",
+            "mouse",
+            "office",
+            "budget"
+        ]
+    },
+    {
+        "id": "P002",
+        "name": "Logitech M331 Silent Plus",
+        "category": "Mouse",
+        "brand": "Logitech",
+        "price": 1450,
+        "stock": 12,
+        "description": "A wireless mouse with silent clicking, ergonomic design, and reliable wireless connectivity.",
+        "tags": [
+            "wireless",
+            "silent",
+            "mouse",
+            "office"
+        ]
+    },
+    {
+        "id": "P003",
+        "name": "Razer DeathAdder Essential",
+        "category": "Mouse",
+        "brand": "Razer",
+        "price": 1850,
+        "stock": 8,
+        "description": "A wired gaming mouse with an ergonomic shape and a high-precision optical sensor.",
+        "tags": [
+            "gaming",
+            "wired",
+            "mouse",
+            "esports"
+        ]
+    },
+    {
+        "id": "P004",
+        "name": "Redragon K552 Kumara",
+        "category": "Keyboard",
+        "brand": "Redragon",
+        "price": 3200,
+        "stock": 15,
+        "description": "A mechanical gaming keyboard with tactile switches, compact layout, and red LED backlighting.",
+        "tags": [
+            "keyboard",
+            "mechanical",
+            "gaming"
+        ]
+    },
+    {
+        "id": "P005",
+        "name": "A4Tech Bloody G300",
+        "category": "Headset",
+        "brand": "A4Tech",
+        "price": 2100,
+        "stock": 6,
+        "description": "A wired gaming headset with a microphone, comfortable ear cushions, and stereo sound.",
+        "tags": [
+            "headset",
+            "gaming",
+            "microphone",
+            "wired"
+        ]
+    },
+    {
+        "id": "P006",
+        "name": "JBL Tune 510BT",
+        "category": "Headphone",
+        "brand": "JBL",
+        "price": 4200,
+        "stock": 10,
+        "description": "A wireless Bluetooth headphone with powerful bass, built-in microphone, and long battery life.",
+        "tags": [
+            "headphone",
+            "bluetooth",
+            "wireless",
+            "music"
+        ]
+    },
+    {
+        "id": "P007",
+        "name": "Samsung 25W USB-C Charger",
+        "category": "Charger",
+        "brand": "Samsung",
+        "price": 1600,
+        "stock": 20,
+        "description": "A 25W USB-C fast charger for compatible smartphones and other USB-C devices.",
+        "tags": [
+            "charger",
+            "fast charging",
+            "usb-c"
+        ]
+    },
+    {
+        "id": "P008",
+        "name": "Anker PowerCore 10000",
+        "category": "Power Bank",
+        "brand": "Anker",
+        "price": 2800,
+        "stock": 0,
+        "description": "A compact 10000mAh portable power bank for charging smartphones and other devices.",
+        "tags": [
+            "power bank",
+            "portable",
+            "charging"
+        ]
+    },
+    {
+        "id": "P009",
+        "name": "Logitech C270 HD Webcam",
+        "category": "Webcam",
+        "brand": "Logitech",
+        "price": 2500,
+        "stock": 9,
+        "description": "An HD webcam for video calls, online meetings, and remote learning with a built-in microphone.",
+        "tags": [
+            "webcam",
+            "video calls",
+            "online meetings"
+        ]
+    },
+    {
+        "id": "P010",
+        "name": "HP 150 Wired Keyboard",
+        "category": "Keyboard",
+        "brand": "HP",
+        "price": 850,
+        "stock": 30,
+        "description": "A budget-friendly wired keyboard for everyday office work, studying, and typing.",
+        "tags": [
+            "keyboard",
+            "wired",
+            "office",
+            "budget"
+        ]
+    },
+    {
+        "id": "P011",
+        "name": "Logitech G102 Lightsync",
+        "category": "Mouse",
+        "brand": "Logitech",
+        "price": 2150,
+        "stock": 18,
+        "description": "A wired gaming mouse featuring customizable RGB lighting and an 8000 DPI optical sensor.",
+        "tags": [
+            "gaming",
+            "mouse",
+            "rgb",
+            "wired"
+        ]
+    },
+    {
+        "id": "P012",
+        "name": "Fantech Crypto VX7",
+        "category": "Mouse",
+        "brand": "Fantech",
+        "price": 1100,
+        "stock": 22,
+        "description": "An affordable macro gaming mouse with adjustable DPI and durable switches.",
+        "tags": [
+            "gaming",
+            "mouse",
+            "budget",
+            "wired"
+        ]
+    },
+    {
+        "id": "P013",
+        "name": "A4Tech OP-720 Wired Mouse",
+        "category": "Mouse",
+        "brand": "A4Tech",
+        "price": 450,
+        "stock": 45,
+        "description": "A classic wired optical mouse built for daily office and home computer use.",
+        "tags": [
+            "mouse",
+            "wired",
+            "office",
+            "budget"
+        ]
+    },
+    {
+        "id": "P014",
+        "name": "Logitech MX Master 3S",
+        "category": "Mouse",
+        "brand": "Logitech",
+        "price": 11500,
+        "stock": 5,
+        "description": "A flagship ergonomic wireless mouse with quiet clicks, MagSpeed scrolling, and multi-device support.",
+        "tags": [
+            "mouse",
+            "wireless",
+            "ergonomic",
+            "productivity"
+        ]
+    },
+    {
+        "id": "P015",
+        "name": "Razer Viper Mini",
+        "category": "Mouse",
+        "brand": "Razer",
+        "price": 2900,
+        "stock": 7,
+        "description": "An ultralight wired gaming mouse with optical switches and a flexible Speedflex cable.",
+        "tags": [
+            "gaming",
+            "mouse",
+            "lightweight",
+            "esports"
+        ]
+    },
+    {
+        "id": "P016",
+        "name": "Rapoo M100 Silent Wireless Mouse",
+        "category": "Mouse",
+        "brand": "Rapoo",
+        "price": 1150,
+        "stock": 14,
+        "description": "A multi-mode wireless mouse supporting Bluetooth and 2.4 GHz connections with silent buttons.",
+        "tags": [
+            "mouse",
+            "wireless",
+            "bluetooth",
+            "silent"
+        ]
+    },
+    {
+        "id": "P017",
+        "name": "Logitech K120 Wired Keyboard",
+        "category": "Keyboard",
+        "brand": "Logitech",
+        "price": 950,
+        "stock": 28,
+        "description": "A full-size spill-resistant wired keyboard with quiet low-profile keys.",
+        "tags": [
+            "keyboard",
+            "wired",
+            "office",
+            "durable"
+        ]
+    },
+    {
+        "id": "P018",
+        "name": "Keychron K2 Wireless Mechanical Keyboard",
+        "category": "Keyboard",
+        "brand": "Keychron",
+        "price": 8900,
+        "stock": 4,
+        "description": "A 75% layout wireless mechanical keyboard compatible with both macOS and Windows.",
+        "tags": [
+            "keyboard",
+            "mechanical",
+            "wireless",
+            "productivity"
+        ]
+    },
+    {
+        "id": "P019",
+        "name": "Fantech Maxfit61 Frost",
+        "category": "Keyboard",
+        "brand": "Fantech",
+        "price": 3450,
+        "stock": 11,
+        "description": "A compact 60% hot-swappable mechanical keyboard with RGB lighting and detachable USB-C cable.",
+        "tags": [
+            "keyboard",
+            "mechanical",
+            "gaming",
+            "rgb"
+        ]
+    },
+    {
+        "id": "P020",
+        "name": "Logitech K380 Multi-Device Bluetooth Keyboard",
+        "category": "Keyboard",
+        "brand": "Logitech",
+        "price": 3300,
+        "stock": 16,
+        "description": "A slim, portable Bluetooth keyboard that switches easily between three connected devices.",
+        "tags": [
+            "keyboard",
+            "bluetooth",
+            "portable",
+            "office"
+        ]
+    },
+    {
+        "id": "P021",
+        "name": "A4Tech KR-85 Wired Keyboard",
+        "category": "Keyboard",
+        "brand": "A4Tech",
+        "price": 750,
+        "stock": 35,
+        "description": "A reliable membrane wired keyboard with rounded keycaps for comfortable typing.",
+        "tags": [
+            "keyboard",
+            "wired",
+            "office",
+            "budget"
+        ]
+    },
+    {
+        "id": "P022",
+        "name": "Redragon K617 Fizz",
+        "category": "Keyboard",
+        "brand": "Redragon",
+        "price": 2950,
+        "stock": 13,
+        "description": "A 60% wired mechanical gaming keyboard with linear red switches and vibrant RGB backlighting.",
+        "tags": [
+            "keyboard",
+            "mechanical",
+            "gaming",
+            "compact"
+        ]
+    },
+    {
+        "id": "P023",
+        "name": "HyperX Cloud Stinger Core",
+        "category": "Headset",
+        "brand": "HyperX",
+        "price": 4500,
+        "stock": 9,
+        "description": "A lightweight gaming headset with swivel-to-mute microphone and immersive directional audio.",
+        "tags": [
+            "headset",
+            "gaming",
+            "wired",
+            "microphone"
+        ]
+    },
+    {
+        "id": "P024",
+        "name": "Havit H2002D Gaming Headset",
+        "category": "Headset",
+        "brand": "Havit",
+        "price": 2650,
+        "stock": 14,
+        "description": "A wired gaming headset with 53mm drivers and a detachable noise-canceling microphone.",
+        "tags": [
+            "headset",
+            "gaming",
+            "wired",
+            "budget"
+        ]
+    },
+    {
+        "id": "P025",
+        "name": "Razer BlackShark V2 X",
+        "category": "Headset",
+        "brand": "Razer",
+        "price": 5400,
+        "stock": 6,
+        "description": "An esports gaming headset with TriForce 50mm drivers and passive noise cancellation.",
+        "tags": [
+            "headset",
+            "gaming",
+            "esports",
+            "wired"
+        ]
+    },
+    {
+        "id": "P026",
+        "name": "Logitech H111 Stereo Headset",
+        "category": "Headset",
+        "brand": "Logitech",
+        "price": 1250,
+        "stock": 21,
+        "description": "A simple 3.5mm wired headset with a rotating boom microphone for calls and online classes.",
+        "tags": [
+            "headset",
+            "office",
+            "online meetings",
+            "budget"
+        ]
+    },
+    {
+        "id": "P027",
+        "name": "Fantech HG11 Captain 7.1",
+        "category": "Headset",
+        "brand": "Fantech",
+        "price": 2400,
+        "stock": 0,
+        "description": "A virtual 7.1 surround sound USB gaming headset with RGB earcup lighting.",
+        "tags": [
+            "headset",
+            "gaming",
+            "rgb",
+            "surround"
+        ]
+    },
+    {
+        "id": "P028",
+        "name": "Sony WH-CH520 Wireless Headphone",
+        "category": "Headphone",
+        "brand": "Sony",
+        "price": 5200,
+        "stock": 11,
+        "description": "An on-ear Bluetooth headphone offering up to 50 hours of battery life and clear call quality.",
+        "tags": [
+            "headphone",
+            "bluetooth",
+            "wireless",
+            "music"
+        ]
+    },
+    {
+        "id": "P029",
+        "name": "Anker Soundcore Q20i",
+        "category": "Headphone",
+        "brand": "Anker",
+        "price": 4900,
+        "stock": 8,
+        "description": "A wireless over-ear headphone with hybrid active noise cancellation and Hi-Res audio support.",
+        "tags": [
+            "headphone",
+            "anc",
+            "bluetooth",
+            "wireless"
+        ]
+    },
+    {
+        "id": "P030",
+        "name": "Edifier W820NB Plus",
+        "category": "Headphone",
+        "brand": "Edifier",
+        "price": 5800,
+        "stock": 7,
+        "description": "A comfortable over-ear wireless headphone featuring active noise cancellation and LDAC support.",
+        "tags": [
+            "headphone",
+            "anc",
+            "wireless",
+            "music"
+        ]
+    },
+    {
+        "id": "P031",
+        "name": "Baseus Bowie D05",
+        "category": "Headphone",
+        "brand": "Baseus",
+        "price": 2850,
+        "stock": 15,
+        "description": "A foldable Bluetooth headphone with 70-hour playback and low-latency mode.",
+        "tags": [
+            "headphone",
+            "bluetooth",
+            "budget",
+            "music"
+        ]
+    },
+    {
+        "id": "P032",
+        "name": "Anker Soundcore R50i",
+        "category": "Earbuds",
+        "brand": "Anker",
+        "price": 1750,
+        "stock": 26,
+        "description": "True wireless earbuds with 10mm drivers, IPX5 water resistance, and 30-hour total playtime.",
+        "tags": [
+            "earbuds",
+            "tws",
+            "bluetooth",
+            "budget"
+        ]
+    },
+    {
+        "id": "P033",
+        "name": "QCY T13 ANC",
+        "category": "Earbuds",
+        "brand": "QCY",
+        "price": 2100,
+        "stock": 19,
+        "description": "Affordable true wireless earbuds featuring active noise cancellation and quad-mic call clarity.",
+        "tags": [
+            "earbuds",
+            "tws",
+            "anc",
+            "bluetooth"
+        ]
+    },
+    {
+        "id": "P034",
+        "name": "Xiaomi Redmi Buds 4 Active",
+        "category": "Earbuds",
+        "brand": "Xiaomi",
+        "price": 1650,
+        "stock": 24,
+        "description": "Compact wireless earbuds with 12mm dynamic drivers and Google Fast Pair support.",
+        "tags": [
+            "earbuds",
+            "tws",
+            "wireless",
+            "budget"
+        ]
+    },
+    {
+        "id": "P035",
+        "name": "Samsung Galaxy Buds FE",
+        "category": "Earbuds",
+        "brand": "Samsung",
+        "price": 7500,
+        "stock": 6,
+        "description": "Ergonomic true wireless earbuds with wingtips, active noise cancellation, and deep bass.",
+        "tags": [
+            "earbuds",
+            "tws",
+            "anc",
+            "music"
+        ]
+    },
+    {
+        "id": "P036",
+        "name": "Apple AirPods Pro 2nd Gen",
+        "category": "Earbuds",
+        "brand": "Apple",
+        "price": 26500,
+        "stock": 3,
+        "description": "Premium wireless earbuds with H2 chip, adaptive audio, and USB-C MagSafe charging case.",
+        "tags": [
+            "earbuds",
+            "anc",
+            "wireless",
+            "premium"
+        ]
+    },
+    {
+        "id": "P037",
+        "name": "OnePlus Nord Buds 2",
+        "category": "Earbuds",
+        "brand": "OnePlus",
+        "price": 3200,
+        "stock": 12,
+        "description": "True wireless earbuds with BassWave enhancement and 25dB active noise cancellation.",
+        "tags": [
+            "earbuds",
+            "tws",
+            "anc",
+            "music"
+        ]
+    },
+    {
+        "id": "P038",
+        "name": "Anker 312 20W USB-C Charger",
+        "category": "Charger",
+        "brand": "Anker",
+        "price": 1350,
+        "stock": 29,
+        "description": "A compact 20W Power Delivery wall charger designed for fast smartphone charging.",
+        "tags": [
+            "charger",
+            "fast charging",
+            "usb-c",
+            "compact"
+        ]
+    },
+    {
+        "id": "P039",
+        "name": "Ugreen Nexode 65W GaN Charger",
+        "category": "Charger",
+        "brand": "Ugreen",
+        "price": 3600,
+        "stock": 10,
+        "description": "A 3-port 65W GaN fast charger capable of powering laptops, tablets, and phones simultaneously.",
+        "tags": [
+            "charger",
+            "gan",
+            "fast charging",
+            "usb-c"
+        ]
+    },
+    {
+        "id": "P040",
+        "name": "Baseus GaN5 Pro 65W Charger",
+        "category": "Charger",
+        "brand": "Baseus",
+        "price": 3250,
+        "stock": 14,
+        "description": "A slim multi-port GaN charger with two USB-C ports and one USB-A port.",
+        "tags": [
+            "charger",
+            "gan",
+            "fast charging",
+            "multi-port"
+        ]
+    },
+    {
+        "id": "P041",
+        "name": "Apple 20W USB-C Power Adapter",
+        "category": "Charger",
+        "brand": "Apple",
+        "price": 2400,
+        "stock": 17,
+        "description": "An official 20W USB-C wall adapter for fast and efficient charging of Apple devices.",
+        "tags": [
+            "charger",
+            "usb-c",
+            "fast charging",
+            "apple"
+        ]
+    },
+    {
+        "id": "P042",
+        "name": "Xiaomi 33W Charging Combo",
+        "category": "Charger",
+        "brand": "Xiaomi",
+        "price": 1400,
+        "stock": 22,
+        "description": "A 33W fast wall charger bundled with a compatible USB-A to USB-C cable.",
+        "tags": [
+            "charger",
+            "fast charging",
+            "budget"
+        ]
+    },
+    {
+        "id": "P043",
+        "name": "Baseus Bipow 20000mAh Power Bank",
+        "category": "Power Bank",
+        "brand": "Baseus",
+        "price": 2450,
+        "stock": 16,
+        "description": "A 20000mAh portable power bank with digital LED display and 20W fast charging.",
+        "tags": [
+            "power bank",
+            "portable",
+            "fast charging"
+        ]
+    },
+    {
+        "id": "P044",
+        "name": "Xiaomi Redmi 10000mAh Power Bank",
+        "category": "Power Bank",
+        "brand": "Xiaomi",
+        "price": 1550,
+        "stock": 25,
+        "description": "A slim 10000mAh dual-output power bank with low-power mode for wearables.",
+        "tags": [
+            "power bank",
+            "portable",
+            "budget"
+        ]
+    },
+    {
+        "id": "P045",
+        "name": "Anker 325 PowerCore 20000mAh",
+        "category": "Power Bank",
+        "brand": "Anker",
+        "price": 3950,
+        "stock": 8,
+        "description": "A high-capacity 20000mAh power bank with PowerIQ technology for reliable multi-device charging.",
+        "tags": [
+            "power bank",
+            "portable",
+            "charging"
+        ]
+    },
+    {
+        "id": "P046",
+        "name": "Ugreen 10000mAh Magnetic Power Bank",
+        "category": "Power Bank",
+        "brand": "Ugreen",
+        "price": 3650,
+        "stock": 9,
+        "description": "A MagSafe-compatible wireless power bank with a foldable kickstand and 20W wired output.",
+        "tags": [
+            "power bank",
+            "wireless",
+            "magsafe",
+            "portable"
+        ]
+    },
+    {
+        "id": "P047",
+        "name": "Romoss Sense 8P+ 30000mAh",
+        "category": "Power Bank",
+        "brand": "Romoss",
+        "price": 2900,
+        "stock": 0,
+        "description": "An ultra-high capacity 30000mAh power bank with three input and three output ports.",
+        "tags": [
+            "power bank",
+            "high capacity",
+            "charging"
+        ]
+    },
+    {
+        "id": "P048",
+        "name": "Logitech C922 Pro Stream Webcam",
+        "category": "Webcam",
+        "brand": "Logitech",
+        "price": 9800,
+        "stock": 5,
+        "description": "A Full HD 1080p streaming webcam with dual microphones and an included tabletop tripod.",
+        "tags": [
+            "webcam",
+            "streaming",
+            "1080p",
+            "video calls"
+        ]
+    },
+    {
+        "id": "P049",
+        "name": "A4Tech PK-910H Full HD Webcam",
+        "category": "Webcam",
+        "brand": "A4Tech",
+        "price": 2350,
+        "stock": 13,
+        "description": "A 1080p plug-and-play webcam with anti-glare coating and a built-in microphone.",
+        "tags": [
+            "webcam",
+            "1080p",
+            "online meetings",
+            "budget"
+        ]
+    },
+    {
+        "id": "P050",
+        "name": "Fantech Luminous C30 Webcam",
+        "category": "Webcam",
+        "brand": "Fantech",
+        "price": 2150,
+        "stock": 11,
+        "description": "A 2K QHD webcam with wide-angle lens and 360-degree rotation for streaming and calls.",
+        "tags": [
+            "webcam",
+            "streaming",
+            "video calls"
+        ]
+    },
+    {
+        "id": "P051",
+        "name": "Rapoo C260 Full HD Webcam",
+        "category": "Webcam",
+        "brand": "Rapoo",
+        "price": 2200,
+        "stock": 10,
+        "description": "A 1080p webcam with omnidirectional noise-canceling microphone and wide-angle view.",
+        "tags": [
+            "webcam",
+            "1080p",
+            "online meetings"
+        ]
+    },
+    {
+        "id": "P052",
+        "name": "JBL Go 3 Portable Speaker",
+        "category": "Speaker",
+        "brand": "JBL",
+        "price": 4100,
+        "stock": 14,
+        "description": "An ultra-portable waterproof Bluetooth speaker with punchy bass and integrated loop.",
+        "tags": [
+            "speaker",
+            "bluetooth",
+            "waterproof",
+            "portable"
+        ]
+    },
+    {
+        "id": "P053",
+        "name": "Anker Soundcore Motion 300",
+        "category": "Speaker",
+        "brand": "Anker",
+        "price": 7800,
+        "stock": 6,
+        "description": "A 30W wireless Hi-Res portable speaker with SmartTune adaptive audio and IPX7 waterproofing.",
+        "tags": [
+            "speaker",
+            "bluetooth",
+            "portable",
+            "music"
+        ]
+    },
+    {
+        "id": "P054",
+        "name": "Edifier R1280T Bookshelf Speakers",
+        "category": "Speaker",
+        "brand": "Edifier",
+        "price": 11200,
+        "stock": 4,
+        "description": "Powered studio bookshelf speakers with 42W RMS output, wood finish, and remote control.",
+        "tags": [
+            "speaker",
+            "desktop",
+            "studio",
+            "music"
+        ]
+    },
+    {
+        "id": "P055",
+        "name": "Fantech GS202 Sonar Desktop Speaker",
+        "category": "Speaker",
+        "brand": "Fantech",
+        "price": 950,
+        "stock": 20,
+        "description": "Compact USB-powered 2.0 stereo desktop speakers for PCs and laptops.",
+        "tags": [
+            "speaker",
+            "desktop",
+            "budget",
+            "wired"
+        ]
+    },
+    {
+        "id": "P056",
+        "name": "JBL Flip 6 Bluetooth Speaker",
+        "category": "Speaker",
+        "brand": "JBL",
+        "price": 12500,
+        "stock": 5,
+        "description": "A rugged IP67 waterproof and dustproof Bluetooth speaker with 12 hours of playtime.",
+        "tags": [
+            "speaker",
+            "bluetooth",
+            "waterproof",
+            "music"
+        ]
+    },
+    {
+        "id": "P057",
+        "name": "SanDisk Ultra Flair 64GB USB 3.0",
+        "category": "Pendrive",
+        "brand": "SanDisk",
+        "price": 750,
+        "stock": 40,
+        "description": "A sleek metal-casing 64GB USB 3.0 flash drive with high-speed file transfers.",
+        "tags": [
+            "pendrive",
+            "storage",
+            "usb",
+            "portable"
+        ]
+    },
+    {
+        "id": "P058",
+        "name": "Kingston DataTraveler Exodia 128GB",
+        "category": "Pendrive",
+        "brand": "Kingston",
+        "price": 1150,
+        "stock": 32,
+        "description": "A 128GB USB 3.2 Gen 1 flash drive with a protective cap and keyring loop.",
+        "tags": [
+            "pendrive",
+            "storage",
+            "usb",
+            "budget"
+        ]
+    },
+    {
+        "id": "P059",
+        "name": "SanDisk Ultra Dual Drive Luxe 64GB",
+        "category": "Pendrive",
+        "brand": "SanDisk",
+        "price": 1050,
+        "stock": 18,
+        "description": "An all-metal 2-in-1 flash drive with reversible USB-C and USB-A connectors.",
+        "tags": [
+            "pendrive",
+            "usb-c",
+            "storage",
+            "portable"
+        ]
+    },
+    {
+        "id": "P060",
+        "name": "Samsung 980 500GB NVMe SSD",
+        "category": "SSD",
+        "brand": "Samsung",
+        "price": 5600,
+        "stock": 10,
+        "description": "A PCIe 3.0 NVMe M.2 internal SSD offering fast read speeds up to 3100 MB/s.",
+        "tags": [
+            "ssd",
+            "nvme",
+            "storage",
+            "pc"
+        ]
+    },
+    {
+        "id": "P061",
+        "name": "Kingston NV2 1TB PCIe 4.0 NVMe SSD",
+        "category": "SSD",
+        "brand": "Kingston",
+        "price": 7200,
+        "stock": 12,
+        "description": "A 1TB M.2 NVMe SSD designed for thinner laptops and high-speed desktop systems.",
+        "tags": [
+            "ssd",
+            "nvme",
+            "storage",
+            "upgrade"
+        ]
+    },
+    {
+        "id": "P062",
+        "name": "WD Green 240GB SATA SSD",
+        "category": "SSD",
+        "brand": "Western Digital",
+        "price": 2450,
+        "stock": 21,
+        "description": "A 2.5-inch SATA internal SSD that boosts everyday computing performance.",
+        "tags": [
+            "ssd",
+            "sata",
+            "storage",
+            "budget"
+        ]
+    },
+    {
+        "id": "P063",
+        "name": "SanDisk Extreme Portable SSD 1TB",
+        "category": "SSD",
+        "brand": "SanDisk",
+        "price": 13500,
+        "stock": 4,
+        "description": "A rugged water- and dust-resistant external NVMe SSD with USB-C connectivity.",
+        "tags": [
+            "ssd",
+            "external",
+            "portable",
+            "storage"
+        ]
+    },
+    {
+        "id": "P064",
+        "name": "TP-Link Archer C6 AC1200 Router",
+        "category": "Router",
+        "brand": "TP-Link",
+        "price": 3250,
+        "stock": 15,
+        "description": "A dual-band gigabit Wi-Fi router with MU-MIMO technology and four external antennas.",
+        "tags": [
+            "router",
+            "wifi",
+            "networking",
+            "dual-band"
+        ]
+    },
+    {
+        "id": "P065",
+        "name": "TP-Link TL-WR840N 300Mbps Router",
+        "category": "Router",
+        "brand": "TP-Link",
+        "price": 1450,
+        "stock": 28,
+        "description": "A budget single-band wireless router suitable for small apartments and basic browsing.",
+        "tags": [
+            "router",
+            "wifi",
+            "budget",
+            "networking"
+        ]
+    },
+    {
+        "id": "P066",
+        "name": "Xiaomi Mi Router 4A Gigabit Edition",
+        "category": "Router",
+        "brand": "Xiaomi",
+        "price": 2600,
+        "stock": 11,
+        "description": "A dual-band gigabit router with app management and four high-gain omnidirectional antennas.",
+        "tags": [
+            "router",
+            "wifi",
+            "dual-band",
+            "networking"
+        ]
+    },
+    {
+        "id": "P067",
+        "name": "Tenda F3 300Mbps Wireless Router",
+        "category": "Router",
+        "brand": "Tenda",
+        "price": 1350,
+        "stock": 19,
+        "description": "A three-antenna wireless router offering stable Wi-Fi coverage for home networks.",
+        "tags": [
+            "router",
+            "wifi",
+            "budget",
+            "networking"
+        ]
+    },
+    {
+        "id": "P068",
+        "name": "Ugreen 6-in-1 USB-C Hub",
+        "category": "Hub",
+        "brand": "Ugreen",
+        "price": 2400,
+        "stock": 14,
+        "description": "An aluminum USB-C hub featuring 4K HDMI, 100W PD pass-through, and USB 3.0 ports.",
+        "tags": [
+            "hub",
+            "usb-c",
+            "adapter",
+            "productivity"
+        ]
+    },
+    {
+        "id": "P069",
+        "name": "Baseus Metal Gleam 8-in-1 Hub",
+        "category": "Hub",
+        "brand": "Baseus",
+        "price": 3400,
+        "stock": 9,
+        "description": "A multi-function USB-C docking station with Ethernet, HDMI, SD card slots, and PD charging.",
+        "tags": [
+            "hub",
+            "usb-c",
+            "dock",
+            "office"
+        ]
+    },
+    {
+        "id": "P070",
+        "name": "Orico 4-Port USB 3.0 Hub",
+        "category": "Hub",
+        "brand": "Orico",
+        "price": 650,
+        "stock": 33,
+        "description": "A compact 4-port USB 3.0 splitter for connecting peripherals to laptops and desktops.",
+        "tags": [
+            "hub",
+            "usb",
+            "budget",
+            "accessories"
+        ]
+    },
+    {
+        "id": "P071",
+        "name": "Anker PowerLine III USB-C to USB-C Cable",
+        "category": "Cable",
+        "brand": "Anker",
+        "price": 850,
+        "stock": 30,
+        "description": "A durable 60W fast-charging USB-C cable tested to withstand 25,000 bends.",
+        "tags": [
+            "cable",
+            "usb-c",
+            "fast charging",
+            "durable"
+        ]
+    },
+    {
+        "id": "P072",
+        "name": "Baseus Cafule 100W USB-C Cable",
+        "category": "Cable",
+        "brand": "Baseus",
+        "price": 550,
+        "stock": 38,
+        "description": "A braided 2-meter USB-C to USB-C cable supporting 100W laptop and phone charging.",
+        "tags": [
+            "cable",
+            "usb-c",
+            "fast charging",
+            "budget"
+        ]
+    },
+    {
+        "id": "P073",
+        "name": "Ugreen 4K HDMI Cable 2m",
+        "category": "Cable",
+        "brand": "Ugreen",
+        "price": 700,
+        "stock": 25,
+        "description": "A braided high-speed HDMI 2.0 cable supporting 4K 60Hz video and audio transmission.",
+        "tags": [
+            "cable",
+            "hdmi",
+            "4k",
+            "display"
+        ]
+    },
+    {
+        "id": "P074",
+        "name": "Ugreen Cat6 Ethernet Cable 5m",
+        "category": "Cable",
+        "brand": "Ugreen",
+        "price": 500,
+        "stock": 27,
+        "description": "A gigabit-speed Cat6 LAN patch cable for stable wired internet connections.",
+        "tags": [
+            "cable",
+            "ethernet",
+            "networking",
+            "wired"
+        ]
+    },
+    {
+        "id": "P075",
+        "name": "Fifine K669B USB Condenser Microphone",
+        "category": "Microphone",
+        "brand": "Fifine",
+        "price": 3400,
+        "stock": 10,
+        "description": "A plug-and-play USB condenser microphone with volume knob and metal tripod stand.",
+        "tags": [
+            "microphone",
+            "usb",
+            "streaming",
+            "podcast"
+        ]
+    },
+    {
+        "id": "P076",
+        "name": "Maono AU-A04 USB Microphone Kit",
+        "category": "Microphone",
+        "brand": "Maono",
+        "price": 4600,
+        "stock": 7,
+        "description": "A studio condenser microphone bundle including a boom arm, shock mount, and pop filter.",
+        "tags": [
+            "microphone",
+            "podcast",
+            "streaming",
+            "studio"
+        ]
+    },
+    {
+        "id": "P077",
+        "name": "Boya BY-M1 Lavalier Microphone",
+        "category": "Microphone",
+        "brand": "Boya",
+        "price": 950,
+        "stock": 24,
+        "description": "An omnidirectional clip-on lapel microphone compatible with smartphones, cameras, and PCs.",
+        "tags": [
+            "microphone",
+            "lavalier",
+            "budget",
+            "video"
+        ]
+    },
+    {
+        "id": "P078",
+        "name": "HyperX SoloCast USB Microphone",
+        "category": "Microphone",
+        "brand": "HyperX",
+        "price": 5800,
+        "stock": 5,
+        "description": "A compact USB gaming microphone with a tap-to-mute sensor and cardioid polar pattern.",
+        "tags": [
+            "microphone",
+            "gaming",
+            "streaming",
+            "usb"
+        ]
+    },
+    {
+        "id": "P079",
+        "name": "Fantech MP44 Sven Mousepad",
+        "category": "Mousepad",
+        "brand": "Fantech",
+        "price": 450,
+        "stock": 35,
+        "description": "A speed-edition gaming mousepad with stitched edges and a non-slip rubber base.",
+        "tags": [
+            "mousepad",
+            "gaming",
+            "budget",
+            "accessories"
+        ]
+    },
+    {
+        "id": "P080",
+        "name": "SteelSeries QcK Medium Mousepad",
+        "category": "Mousepad",
+        "brand": "SteelSeries",
+        "price": 1450,
+        "stock": 16,
+        "description": "A micro-woven cloth gaming mousepad optimized for both optical and laser sensors.",
+        "tags": [
+            "mousepad",
+            "gaming",
+            "esports",
+            "cloth"
+        ]
+    },
+    {
+        "id": "P081",
+        "name": "Razer Gigantus V2 Large Mousepad",
+        "category": "Mousepad",
+        "brand": "Razer",
+        "price": 1750,
+        "stock": 12,
+        "description": "A large textured cloth mousepad built for fluid swipes and pixel-precise aiming.",
+        "tags": [
+            "mousepad",
+            "gaming",
+            "large",
+            "esports"
+        ]
+    },
+    {
+        "id": "P082",
+        "name": "Havit HV-F2056 Laptop Cooling Pad",
+        "category": "Cooling Pad",
+        "brand": "Havit",
+        "price": 1850,
+        "stock": 13,
+        "description": "A slim laptop cooler with three ultra-quiet LED fans and adjustable height settings.",
+        "tags": [
+            "cooling pad",
+            "laptop",
+            "accessories",
+            "cooling"
+        ]
+    },
+    {
+        "id": "P083",
+        "name": "DeepCool N180 FS Laptop Cooler",
+        "category": "Cooling Pad",
+        "brand": "DeepCool",
+        "price": 1350,
+        "stock": 17,
+        "description": "A metal-mesh laptop cooling pad featuring a single large 180mm fan for steady airflow.",
+        "tags": [
+            "cooling pad",
+            "laptop",
+            "budget",
+            "cooling"
+        ]
+    },
+    {
+        "id": "P084",
+        "name": "Ugreen Foldable Aluminum Laptop Stand",
+        "category": "Laptop Stand",
+        "brand": "Ugreen",
+        "price": 1650,
+        "stock": 20,
+        "description": "A portable aluminum alloy laptop stand with five adjustable angles for better posture.",
+        "tags": [
+            "laptop stand",
+            "ergonomic",
+            "portable",
+            "office"
+        ]
+    },
+    {
+        "id": "P085",
+        "name": "Baseus Ultra-Thin Foldable Laptop Stand",
+        "category": "Laptop Stand",
+        "brand": "Baseus",
+        "price": 850,
+        "stock": 22,
+        "description": "An adhesive ultra-slim kickstand that attaches directly to the bottom of a laptop.",
+        "tags": [
+            "laptop stand",
+            "slim",
+            "portable",
+            "budget"
+        ]
+    },
+    {
+        "id": "P086",
+        "name": "Xiaomi Mi Band 8",
+        "category": "Smartwatch",
+        "brand": "Xiaomi",
+        "price": 3850,
+        "stock": 15,
+        "description": "A sleek fitness tracker with a 60Hz AMOLED display, heart rate monitoring, and 16-day battery life.",
+        "tags": [
+            "smartwatch",
+            "fitness",
+            "wearable",
+            "bluetooth"
+        ]
+    },
+    {
+        "id": "P087",
+        "name": "Amazfit Bip 5 Smartwatch",
+        "category": "Smartwatch",
+        "brand": "Amazfit",
+        "price": 6900,
+        "stock": 8,
+        "description": "A large-screen smartwatch featuring built-in GPS, Bluetooth calling, and 120+ sports modes.",
+        "tags": [
+            "smartwatch",
+            "gps",
+            "fitness",
+            "calling"
+        ]
+    },
+    {
+        "id": "P088",
+        "name": "Haylou Solar Plus RT3",
+        "category": "Smartwatch",
+        "brand": "Haylou",
+        "price": 3950,
+        "stock": 11,
+        "description": "A round AMOLED smartwatch with Bluetooth phone calls and SpO2 blood oxygen tracking.",
+        "tags": [
+            "smartwatch",
+            "amoled",
+            "calling",
+            "budget"
+        ]
+    },
+    {
+        "id": "P089",
+        "name": "Samsung Galaxy Watch 6 44mm",
+        "category": "Smartwatch",
+        "brand": "Samsung",
+        "price": 24500,
+        "stock": 0,
+        "description": "A Wear OS smartwatch with sapphire crystal glass, sleep coaching, and body composition analysis.",
+        "tags": [
+            "smartwatch",
+            "wearable",
+            "fitness",
+            "premium"
+        ]
+    },
+    {
+        "id": "P090",
+        "name": "Dell SE2222H 22-Inch Monitor",
+        "category": "Monitor",
+        "brand": "Dell",
+        "price": 11800,
+        "stock": 7,
+        "description": "A 21.5-inch Full HD VA monitor with slim bezels and ComfortView flicker-free technology.",
+        "tags": [
+            "monitor",
+            "1080p",
+            "office",
+            "display"
+        ]
+    },
+    {
+        "id": "P091",
+        "name": "HP M24f 23.8-Inch IPS Monitor",
+        "category": "Monitor",
+        "brand": "HP",
+        "price": 17500,
+        "stock": 6,
+        "description": "An ultra-slim 23.8-inch Full HD IPS monitor with 75Hz refresh rate and AMD FreeSync.",
+        "tags": [
+            "monitor",
+            "ips",
+            "1080p",
+            "office"
+        ]
+    },
+    {
+        "id": "P092",
+        "name": "MSI G2412 24-Inch 170Hz Gaming Monitor",
+        "category": "Monitor",
+        "brand": "MSI",
+        "price": 22500,
+        "stock": 5,
+        "description": "A 23.8-inch IPS gaming monitor featuring a 170Hz refresh rate and 1ms response time.",
+        "tags": [
+            "monitor",
+            "gaming",
+            "170hz",
+            "ips"
+        ]
+    },
+    {
+        "id": "P093",
+        "name": "Asus VZ24EHE 24-Inch Eye Care Monitor",
+        "category": "Monitor",
+        "brand": "Asus",
+        "price": 16800,
+        "stock": 8,
+        "description": "A frameless 23.8-inch IPS display with low blue light filter and 75Hz refresh rate.",
+        "tags": [
+            "monitor",
+            "ips",
+            "eye care",
+            "office"
+        ]
+    },
+    {
+        "id": "P094",
+        "name": "Logitech MK220 Wireless Keyboard and Mouse Combo",
+        "category": "Combo",
+        "brand": "Logitech",
+        "price": 1950,
+        "stock": 18,
+        "description": "A space-saving wireless keyboard and mouse set sharing a single plug-and-play USB receiver.",
+        "tags": [
+            "combo",
+            "wireless",
+            "keyboard",
+            "mouse"
+        ]
+    },
+    {
+        "id": "P095",
+        "name": "Dell KM117 Wireless Keyboard and Mouse",
+        "category": "Combo",
+        "brand": "Dell",
+        "price": 2400,
+        "stock": 12,
+        "description": "A full-size chiclet wireless keyboard paired with an optical mouse for clutter-free desks.",
+        "tags": [
+            "combo",
+            "wireless",
+            "office",
+            "keyboard"
+        ]
+    },
+    {
+        "id": "P096",
+        "name": "A4Tech KRS-8572 Wired Combo",
+        "category": "Combo",
+        "brand": "A4Tech",
+        "price": 1150,
+        "stock": 26,
+        "description": "A durable wired keyboard and optical mouse bundle built for offices and computer labs.",
+        "tags": [
+            "combo",
+            "wired",
+            "budget",
+            "office"
+        ]
+    },
+    {
+        "id": "P097",
+        "name": "Wacom One By Wacom Small CTL-472",
+        "category": "Drawing Tablet",
+        "brand": "Wacom",
+        "price": 4400,
+        "stock": 9,
+        "description": "A compact pen tablet with a battery-free pressure-sensitive stylus for digital art and teaching.",
+        "tags": [
+            "drawing tablet",
+            "stylus",
+            "design",
+            "education"
+        ]
+    },
+    {
+        "id": "P098",
+        "name": "Huion Inspiroy H640P Graphics Tablet",
+        "category": "Drawing Tablet",
+        "brand": "Huion",
+        "price": 4650,
+        "stock": 7,
+        "description": "A slim drawing tablet featuring 6 programmable press keys and 8192 levels of pen pressure.",
+        "tags": [
+            "drawing tablet",
+            "design",
+            "stylus",
+            "creative"
+        ]
+    },
+    {
+        "id": "P099",
+        "name": "TP-Link UB500 Bluetooth 5.0 Nano USB Adapter",
+        "category": "Adapter",
+        "brand": "TP-Link",
+        "price": 750,
+        "stock": 31,
+        "description": "A tiny plug-and-play USB dongle that adds Bluetooth 5.0 connectivity to desktop PCs.",
+        "tags": [
+            "adapter",
+            "bluetooth",
+            "usb",
+            "pc"
+        ]
+    },
+    {
+        "id": "P100",
+        "name": "TP-Link Archer T2U Nano Wi-Fi Adapter",
+        "category": "Adapter",
+        "brand": "TP-Link",
+        "price": 1250,
+        "stock": 19,
+        "description": "A miniature AC600 dual-band USB Wi-Fi adapter for connecting desktops to 5GHz networks.",
+        "tags": [
+            "adapter",
+            "wifi",
+            "usb",
+            "networking"
+        ]
+    }
+]
