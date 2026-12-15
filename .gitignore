@@ -1,0 +1,35 @@
+# Local model weights and Hugging Face download caches (keep placeholder only)
+models/*
+!models/.gitkeep
+
+# Internal developer & demonstration guide (keep local only)
+GUIDELINE.md
+
+# Python virtual environments & bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Node.js & Next.js build outputs
+node_modules/
+apps/web/node_modules/
+apps/web/.next/
+apps/web/out/
+apps/web/tsconfig.tsbuildinfo
+coverage/
+
+# Runtime agent logs
+logs/
+
+# Local environment secrets
+.env
+.env.*
+!.env.example
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
