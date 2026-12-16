@@ -1,0 +1,1846 @@
+[
+  {
+    "id": "prod-01",
+    "slug": "allen-solly-textured-handheld-bag",
+    "brand": "Allen Solly",
+    "name": {
+      "ar": "حقيبة يد نسائية بنقشة مميزة",
+      "en": "Women Textured Handheld Bag"
+    },
+    "description": {
+      "ar": "حقيبة يد أنيقة بتصميم عملي وجلد فاخر مناسب للإطلالات اليومية والمناسبات في الرياض وجدة.",
+      "en": "Textured everyday handheld bag with structured compartments and refined gold-tone hardware."
+    },
+    "additionalInfo": {
+      "ar": "خامة خارجية متينة مع بطانة داخلية مزدوجة وحزام كتف قابل للإزالة.",
+      "en": "Pebbled synthetic leather exterior, dual zip divider, and detachable strap."
+    },
+    "categoryId": "bags",
+    "subcategorySlug": "handheld-bags",
+    "price": 80,
+    "originalPrice": 100,
+    "images": [
+      "products/Allen Solly - Women Textured Handheld Bag.png"
+    ],
+    "tags": [
+      "bestseller",
+      "bags",
+      "women"
+    ],
+    "rating": 4.9,
+    "reviewCount": 86,
+    "isFeatured": true,
+    "isDeal": true,
+    "variants": [
+      {
+        "id": "v-01-be-reg",
+        "color": "Orange",
+        "colorName": {
+          "ar": "بيج",
+          "en": "Tan"
+        },
+        "colorHex": "#E1A053",
+        "size": "Regular",
+        "stock": 8
+      },
+      {
+        "id": "v-01-bk-reg",
+        "color": "Black",
+        "colorName": {
+          "ar": "أسود",
+          "en": "Black"
+        },
+        "colorHex": "#131118",
+        "size": "Regular",
+        "stock": 4
+      }
+    ],
+    "createdAt": "2026-01-10T09:00:00Z"
+  },
+  {
+    "id": "prod-02",
+    "slug": "louis-philippe-polo-collar-tshirt",
+    "brand": "Louis Philippe Sport",
+    "name": {
+      "ar": "تيشيرت بياقة بولو كم طويل",
+      "en": "Polo Collar T-Shirt"
+    },
+    "description": {
+      "ar": "تيشيرت قطني ناعم بقصة مريحة وياقة كلاسيكية تناسب الأجواء المعتدلة.",
+      "en": "Soft combed cotton long-sleeve pullover crafted for clean daily comfort."
+    },
+    "additionalInfo": {
+      "ar": "قطن بنسبة 100% قابل للغسل في الغسالة مع حياكة متقنة.",
+      "en": "100% breathable cotton jersey with reinforced shoulder seams."
+    },
+    "categoryId": "men",
+    "subcategorySlug": "t-shirts",
+    "price": 50,
+    "originalPrice": 55,
+    "images": [
+      "products/Louis Philippe Sport - Polo Collar T-Shirt.png"
+    ],
+    "tags": [
+      "bestseller",
+      "men",
+      "casual"
+    ],
+    "rating": 4.7,
+    "reviewCount": 42,
+    "isFeatured": true,
+    "variants": [
+      {
+        "id": "v-02-bl-m",
+        "color": "Blue",
+        "colorName": {
+          "ar": "أزرق فاتح",
+          "en": "Blue"
+        },
+        "colorHex": "#5553E1",
+        "size": "M",
+        "stock": 10
+      },
+      {
+        "id": "v-02-bl-l",
+        "color": "Blue",
+        "colorName": {
+          "ar": "أزرق فاتح",
+          "en": "Blue"
+        },
+        "colorHex": "#5553E1",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "id": "v-02-bk-xl",
+        "color": "Black",
+        "colorName": {
+          "ar": "أسود",
+          "en": "Black"
+        },
+        "colorHex": "#131118",
+        "size": "XL",
+        "stock": 6
+      }
+    ],
+    "createdAt": "2026-01-12T09:00:00Z"
+  },
+  {
+    "id": "prod-03",
+    "slug": "adidas-adi-dash-running-shoes",
+    "brand": "Adidas",
+    "name": {
+      "ar": "حذاء جري رجالي أدي داش",
+      "en": "Men adi-dash Running Shoes"
+    },
+    "description": {
+      "ar": "حذاء رياضي خفيف الوزن بنعل مرن ومبطن لدعم الخطوات اليومية والتمارين.",
+      "en": "Lightweight suede-and-mesh running sneaker built with responsive cushioning."
+    },
+    "additionalInfo": {
+      "ar": "نعل خارجي مطاطي مقاوم للانزلاق مع تهوية جانبية.",
+      "en": "Non-marking rubber outsole and breathable textile lining."
+    },
+    "categoryId": "accessories",
+    "subcategorySlug": "sports-shoes",
+    "price": 60,
+    "originalPrice": 75,
+    "images": [
+      "products/Adidas - Men adi-dash Running Shoes.png"
+    ],
+    "tags": [
+      "bestseller",
+      "footwear",
+      "men",
+      "deals"
+    ],
+    "rating": 4.8,
+    "reviewCount": 115,
+    "isFeatured": true,
+    "isDeal": true,
+    "variants": [
+      {
+        "id": "v-03-bl-l",
+        "color": "Blue",
+        "colorName": {
+          "ar": "رمادي مزرق",
+          "en": "Blue"
+        },
+        "colorHex": "#5553E1",
+        "size": "L",
+        "stock": 12
+      },
+      {
+        "id": "v-03-bk-xl",
+        "color": "Black",
+        "colorName": {
+          "ar": "أسود",
+          "en": "Black"
+        },
+        "colorHex": "#131118",
+        "size": "XL",
+        "stock": 5
+      }
+    ],
+    "createdAt": "2026-01-14T09:00:00Z"
+  },
+  {
+    "id": "prod-04",
+    "slug": "roadstar-printed-cotton-tshirt",
+    "brand": "Roadstar",
+    "name": {
+      "ar": "تيشيرت قطني مطبوع",
+      "en": "Printed Cotton T-Shirt"
+    },
+    "description": {
+      "ar": "تيشيرت قطن أسود بطبعة جرافيك حديثة مناسب للإطلالات الكاجوال اليومية.",
+      "en": "Relaxed crewneck cotton tee featuring monochrome graphic artwork."
+    },
+    "additionalInfo": {
+      "ar": "قطن ممشط 180 جرام بثبات ألوان عالي.",
+      "en": "180 GSM combed cotton with pre-shrunk finish."
+    },
+    "categoryId": "men",
+    "subcategorySlug": "t-shirts",
+    "price": 38,
+    "originalPrice": 40,
+    "images": [
+      "products/Roadstar - Printed Cotton T-Shirt.png"
+    ],
+    "tags": [
+      "bestseller",
+      "men",
+      "t-shirt"
+    ],
+    "rating": 4.6,
+    "reviewCount": 59,
+    "isFeatured": true,
+    "variants": [
+      {
+        "id": "v-04-bk-s",
+        "color": "Black",
+        "colorName": {
+          "ar": "أسود",
+          "en": "Black"
+        },
+        "colorHex": "#131118",
+        "size": "S",
+        "stock": 7
+      },
+      {
+        "id": "v-04-bk-m",
+        "color": "Black",
+        "colorName": {
+          "ar": "أسود",
+          "en": "Black"
+        },
+        "colorHex": "#131118",
+        "size": "M",
+        "stock": 11
+      },
+      {
+        "id": "v-04-bk-l",
+        "color": "Black",
+        "colorName": {
+          "ar": "أسود",
+          "en": "Black"
+        },
+        "colorHex": "#131118",
+        "size": "L",
+        "stock": 4
+      }
+    ],
+    "createdAt": "2026-01-15T09:00:00Z"
+  },
+  {
+    "id": "prod-05",
+    "slug": "us-polo-tailored-cotton-casual-shirt",
+    "brand": "US Polo",
+    "name": {
+      "ar": "قميص قطني كاجوال بقصة أنيقة",
+      "en": "Tailored Cotton Casual Shirt"
+    },
+    "description": {
+      "ar": "قميص كحلي بنقشة عصرية خفيفة وقصة متوازنة مثالي للخروج الصيفي.",
+      "en": "Tailored short-sleeve navy cotton shirt with subtle botanical print."
+    },
+    "additionalInfo": {
+      "ar": "ياقة بأزرار خفية وخامة مسامية باردة.",
+      "en": "Button-down collar with lightweight woven poplin."
+    },
+    "categoryId": "men",
+    "subcategorySlug": "casual-shirts",
+    "price": 40,
+    "originalPrice": 50,
+    "images": [
+      "products/US Polo - Tailored Cotton Casual Shirt.png"
+    ],
+    "tags": [
+      "bestseller",
+      "men",
+      "shirt"
+    ],
+    "rating": 4.8,
+    "reviewCount": 73,
+    "isFeatured": true,
+    "variants": [
+      {
+        "id": "v-05-bl-m",
+        "color": "Blue",
+        "colorName": {
+          "ar": "كحلي",
+          "en": "Blue"
+        },
+        "colorHex": "#5553E1",
+        "size": "M",
+        "stock": 9
+      },
+      {
+        "id": "v-05-rd-l",
+        "color": "Red",
+        "colorName": {
+          "ar": "أحمر",
+          "en": "Red"
+        },
+        "colorHex": "#E15353",
+        "size": "L",
+        "stock": 5
+      }
+    ],
+    "createdAt": "2026-01-16T09:00:00Z"
+  },
+  {
+    "id": "prod-06",
+    "slug": "zyla-women-sandals",
+    "brand": "Zyla",
+    "name": {
+      "ar": "صندل نسائي بكعب أنيق",
+      "en": "Women Sandals"
+    },
+    "description": {
+      "ar": "صندل أسود بأربطة عصرية وكعب مريح يلائم السهرات والمناسبات.",
+      "en": "Strappy black block-heel sandals crafted for balanced evening comfort."
+    },
+    "additionalInfo": {
+      "ar": "كعب بارتفاع 6 سم ونعل مبطن ناعم.",
+      "en": "6cm block heel with cushioned footbed and adjustable buckle."
+    },
+    "categoryId": "women",
+    "subcategorySlug": "heels-sandals",
+    "price": 35,
+    "originalPrice": 40,
+    "images": [
+      "products/Zyla - Women Sandals.png"
+    ],
+    "tags": [
+      "bestseller",
+      "women",
+      "footwear"
+    ],
+    "rating": 4.5,
+    "reviewCount": 34,
+    "isFeatured": true,
+    "variants": [
+      {
+        "id": "v-06-bk-s",
+        "color": "Black",
+        "colorName": {
+          "ar": "أسود",
+          "en": "Black"
+        },
+        "colorHex": "#131118",
+        "size": "S",
+        "stock": 6
+      },
+      {
+        "id": "v-06-bk-m",
+        "color": "Black",
+        "colorName": {
+          "ar": "أسود",
+          "en": "Black"
+        },
+        "colorHex": "#131118",
+        "size": "M",
+        "stock": 8
+      }
+    ],
+    "createdAt": "2026-01-17T09:00:00Z"
+  },
+  {
+    "id": "prod-07",
+    "slug": "yk-disney-girls-pink-moana-dress",
+    "brand": "YK Disney",
+    "name": {
+      "ar": "فستان بناتي مطبوع باللون الوردي والأسود",
+      "en": "Girls Pink Moana Printed Dress"
+    },
+    "description": {
+      "ar": "فستان احتفالي أنيق للبنات بفيونكة وردية وتنورة تول خفيفة.",
+      "en": "Festive party dress featuring sequin bodice, satin waist bow, and layered tulle skirt."
+    },
+    "additionalInfo": {
+      "ar": "بطانة قطنية ناعمة على البشرة وسحاب خلفي مخفي.",
+      "en": "100% cotton inner lining with concealed back zip closure."
+    },
+    "categoryId": "kids",
+    "subcategorySlug": "party-wear",
+    "price": 80,
+    "originalPrice": 100,
+    "images": [
+      "products/YK Disney - Girls Pink Moana Printed Dress.png"
+    ],
+    "tags": [
+      "bestseller",
+      "kids",
+      "dress"
+    ],
+    "rating": 5,
+    "reviewCount": 121,
+    "isFeatured": true,
+    "isDeal": true,
+    "variants": [
+      {
+        "id": "v-07-rd-s",
+        "color": "Red",
+        "colorName": {
+          "ar": "وردي",
+          "en": "Pink"
+        },
+        "colorHex": "#E15353",
+        "size": "S",
+        "stock": 7
+      },
+      {
+        "id": "v-07-bk-m",
+        "color": "Black",
+        "colorName": {
+          "ar": "أسود",
+          "en": "Black"
+        },
+        "colorHex": "#131118",
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "id": "v-07-bl-l",
+        "color": "Blue",
+        "colorName": {
+          "ar": "أزرق",
+          "en": "Blue"
+        },
+        "colorHex": "#5553E1",
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "id": "v-07-gr-xl",
+        "color": "Green",
+        "colorName": {
+          "ar": "أخضر",
+          "en": "Green"
+        },
+        "colorHex": "#A3D139",
+        "size": "XL",
+        "stock": 3
+      }
+    ],
+    "createdAt": "2026-01-18T09:00:00Z"
+  },
+  {
+    "id": "prod-08",
+    "slug": "arrow-casual-blue-jeans",
+    "brand": "Arrow",
+    "name": {
+      "ar": "جينز أزرق كاجوال",
+      "en": "Casual Blue Jeans"
+    },
+    "description": {
+      "ar": "بنطال جينز أزرق بقصة مستقيمة وخامة دنيم مرنة للارتداء اليومي.",
+      "en": "Straight-fit washed blue denim jeans with subtle stretch comfort."
+    },
+    "additionalInfo": {
+      "ar": "98% قطن، 2% إيلاستين مع 5 جيوب عملية.",
+      "en": "98% cotton, 2% elastane five-pocket denim."
+    },
+    "categoryId": "men",
+    "subcategorySlug": "casual-shirts",
+    "price": 50,
+    "originalPrice": 60,
+    "images": [
+      "products/Arrow - Casual Blue Jeans.png"
+    ],
+    "tags": [
+      "men",
+      "denim",
+      "casual"
+    ],
+    "rating": 4.6,
+    "reviewCount": 64,
+    "variants": [
+      {
+        "id": "v-08-bl-m",
+        "color": "Blue",
+        "colorName": {
+          "ar": "أزرق",
+          "en": "Blue"
+        },
+        "colorHex": "#5553E1",
+        "size": "M",
+        "stock": 14
+      },
+      {
+        "id": "v-08-bl-l",
+        "color": "Blue",
+        "colorName": {
+          "ar": "أزرق",
+          "en": "Blue"
+        },
+        "colorHex": "#5553E1",
+        "size": "L",
+        "stock": 9
+      }
+    ],
+    "createdAt": "2026-01-19T09:00:00Z"
+  },
+  {
+    "id": "prod-09",
+    "slug": "trendyol-floral-embroidered-maxi-dress",
+    "brand": "Trendyol",
+    "name": {
+      "ar": "فستان ماكسي مطرز",
+      "en": "Floral Embroidered Maxi Dress"
+    },
+    "description": {
+      "ar": "فستان سهرة طويل بلون بنفسجي عميق وتفاصيل حزام أنيقة عند الخصر.",
+      "en": "Floor-length evening maxi dress with sculpted waist band and fluid drape."
+    },
+    "additionalInfo": {
+      "ar": "قماش شيفون مبطن بالكامل مناسب للمناسبات.",
+      "en": "Fully lined woven chiffon silhouette with back zip."
+    },
+    "categoryId": "women",
+    "subcategorySlug": "dresses",
+    "price": 35,
+    "originalPrice": 45,
+    "images": [
+      "products/Trendyol - Floral Embroidered Maxi Dress.png"
+    ],
+    "tags": [
+      "bestseller",
+      "women",
+      "dresses"
+    ],
+    "rating": 4.8,
+    "reviewCount": 91,
+    "isFeatured": true,
+    "variants": [
+      {
+        "id": "v-09-rd-s",
+        "color": "Red",
+        "colorName": {
+          "ar": "أرجواني",
+          "en": "Plum"
+        },
+        "colorHex": "#B21589",
+        "size": "S",
+        "stock": 6
+      },
+      {
+        "id": "v-09-rd-m",
+        "color": "Red",
+        "colorName": {
+          "ar": "أرجواني",
+          "en": "Plum"
+        },
+        "colorHex": "#B21589",
+        "size": "M",
+        "stock": 10
+      },
+      {
+        "id": "v-09-bk-l",
+        "color": "Black",
+        "colorName": {
+          "ar": "أسود",
+          "en": "Black"
+        },
+        "colorHex": "#131118",
+        "size": "L",
+        "stock": 4
+      }
+    ],
+    "createdAt": "2026-01-20T09:00:00Z"
+  },
+  {
+    "id": "prod-10",
+    "slug": "allen-solly-brown-leather-jacket",
+    "brand": "Allen Solly",
+    "name": {
+      "ar": "جاكيت جلد بني",
+      "en": "Brown Leather Jacket"
+    },
+    "description": {
+      "ar": "جاكيت شتوي بياقة كلاسيكية وجيوب أمامية مزدوجة لإطلالة دافئة وأنيقة.",
+      "en": "Structured brown utility jacket with utility pockets and quilted interior."
+    },
+    "additionalInfo": {
+      "ar": "مقاوم للرياح مع بطانة شتوية مريحة.",
+      "en": "Wind-resistant shell with brushed cotton lining."
+    },
+    "categoryId": "winter-wear",
+    "subcategorySlug": "leather-jackets",
+    "price": 60,
+    "originalPrice": 70,
+    "images": [
+      "products/Allen Solly - Brown Leather Jacket.png"
+    ],
+    "tags": [
+      "winter",
+      "men",
+      "jackets",
+      "deals"
+    ],
+    "rating": 4.9,
+    "reviewCount": 52,
+    "isDeal": true,
+    "variants": [
+      {
+        "id": "v-10-or-l",
+        "color": "Orange",
+        "colorName": {
+          "ar": "بني",
+          "en": "Brown"
+        },
+        "colorHex": "#E1A053",
+        "size": "L",
+        "stock": 7
+      },
+      {
+        "id": "v-10-bk-xl",
+        "color": "Black",
+        "colorName": {
+          "ar": "أسود",
+          "en": "Black"
+        },
+        "colorHex": "#131118",
+        "size": "XL",
+        "stock": 5
+      }
+    ],
+    "createdAt": "2026-01-21T09:00:00Z"
+  },
+  {
+    "id": "prod-11",
+    "slug": "us-polo-casual-shoe-for-men",
+    "brand": "US Polo",
+    "name": {
+      "ar": "حذاء رجالي كاجوال جلد",
+      "en": "Casual Shoe for Men"
+    },
+    "description": {
+      "ar": "حذاء رجالي عملي بدون أربطة بخياطة يدوية أنيقة وملمس جلدي ناعم.",
+      "en": "Slip-on brown leather loafer with contrast hand-stitched moccasin toe."
+    },
+    "additionalInfo": {
+      "ar": "بطانة داخلية ممتصة للصدمات مناسبة للمشي الطويل.",
+      "en": "Cushioned leather insole and flexible rubber grip sole."
+    },
+    "categoryId": "accessories",
+    "subcategorySlug": "casual-shoes",
+    "price": 40,
+    "originalPrice": 50,
+    "images": [
+      "products/US Polo - Casual Shoe for Men.png"
+    ],
+    "tags": [
+      "men",
+      "footwear"
+    ],
+    "rating": 4.6,
+    "reviewCount": 38,
+    "variants": [
+      {
+        "id": "v-11-or-m",
+        "color": "Orange",
+        "colorName": {
+          "ar": "بني",
+          "en": "Brown"
+        },
+        "colorHex": "#E1A053",
+        "size": "M",
+        "stock": 9
+      },
+      {
+        "id": "v-11-bk-l",
+        "color": "Black",
+        "colorName": {
+          "ar": "أسود",
+          "en": "Black"
+        },
+        "colorHex": "#131118",
+        "size": "L",
+        "stock": 6
+      }
+    ],
+    "createdAt": "2026-01-22T09:00:00Z"
+  },
+  {
+    "id": "prod-12",
+    "slug": "gucci-leather-hand-purse-red",
+    "brand": "Gucci",
+    "name": {
+      "ar": "حقيبة يد جلدية حمراء فاخرة",
+      "en": "Leather Hand Purse"
+    },
+    "description": {
+      "ar": "حقيبة كتف جلدية مبطنة باللون الأحمر الكلاسيكي مع سلسلة معدنية.",
+      "en": "Quilted crimson leather shoulder purse finished with chain strap."
+    },
+    "additionalInfo": {
+      "ar": "تصميم فاخر بحجم مثالي للمقتنيات اليومية.",
+      "en": "Compact quilted calfskin silhouette with magnetic flap closure."
+    },
+    "categoryId": "wallets",
+    "subcategorySlug": "card-holders",
+    "price": 40,
+    "originalPrice": 60,
+    "images": [
+      "products/Gucci - Leather Hand Purse.png"
+    ],
+    "tags": [
+      "women",
+      "bags",
+      "deals"
+    ],
+    "rating": 4.9,
+    "reviewCount": 67,
+    "isDeal": true,
+    "variants": [
+      {
+        "id": "v-12-rd-reg",
+        "color": "Red",
+        "colorName": {
+          "ar": "أحمر",
+          "en": "Red"
+        },
+        "colorHex": "#E15353",
+        "size": "Regular",
+        "stock": 5
+      },
+      {
+        "id": "v-12-bk-reg",
+        "color": "Black",
+        "colorName": {
+          "ar": "أسود",
+          "en": "Black"
+        },
+        "colorHex": "#131118",
+        "size": "Regular",
+        "stock": 3
+      }
+    ],
+    "createdAt": "2026-01-23T09:00:00Z"
+  },
+  {
+    "id": "prod-13",
+    "slug": "yk-disney-red-printed-tshirt",
+    "brand": "YK Disney",
+    "name": {
+      "ar": "تيشيرت مطبوع أحمر",
+      "en": "Red Printed T-Shirt"
+    },
+    "description": {
+      "ar": "تيشيرت قطني أحمر مريح برسومات حيوية للاستخدام اليومي.",
+      "en": "Bright crimson cotton tee crafted for relaxed everyday wear."
+    },
+    "additionalInfo": {
+      "ar": "قطن 100% ناعم ومريح في الصيف.",
+      "en": "100% soft-washed cotton knit."
+    },
+    "categoryId": "kids",
+    "subcategorySlug": "kids-tshirts",
+    "price": 30,
+    "originalPrice": 35,
+    "images": [
+      "products/YK Disney - Red Printed T-Shirt.png"
+    ],
+    "tags": [
+      "kids",
+      "t-shirt"
+    ],
+    "rating": 4.5,
+    "reviewCount": 29,
+    "variants": [
+      {
+        "id": "v-13-rd-s",
+        "color": "Red",
+        "colorName": {
+          "ar": "أحمر",
+          "en": "Red"
+        },
+        "colorHex": "#E15353",
+        "size": "S",
+        "stock": 15
+      },
+      {
+        "id": "v-13-rd-m",
+        "color": "Red",
+        "colorName": {
+          "ar": "أحمر",
+          "en": "Red"
+        },
+        "colorHex": "#E15353",
+        "size": "M",
+        "stock": 10
+      }
+    ],
+    "createdAt": "2026-01-24T09:00:00Z"
+  },
+  {
+    "id": "prod-14",
+    "slug": "roadstar-printed-blazer-for-men",
+    "brand": "Roadstar",
+    "name": {
+      "ar": "بليزر رجالي بتصميم عصري",
+      "en": "Printed Blazer for Men"
+    },
+    "description": {
+      "ar": "بليزر ثنائي اللون بتفاصيل أنيقة مثالي لإطلالات العمل والمناسبات.",
+      "en": "Two-tone tailored blazer combining textured melange panels with sleek dark sleeves."
+    },
+    "additionalInfo": {
+      "ar": "مزود ببطانة داخلية ناعمة وأزرار أمامية متينة.",
+      "en": "Structured notch lapel with breathable satin lining."
+    },
+    "categoryId": "winter-wear",
+    "subcategorySlug": "blazers",
+    "price": 60,
+    "originalPrice": 70,
+    "images": [
+      "products/Roadstar - Printed Blazer for Men.png"
+    ],
+    "tags": [
+      "men",
+      "winter",
+      "formal"
+    ],
+    "rating": 4.7,
+    "reviewCount": 48,
+    "variants": [
+      {
+        "id": "v-14-bk-l",
+        "color": "Black",
+        "colorName": {
+          "ar": "رمادي/أسود",
+          "en": "Black"
+        },
+        "colorHex": "#131118",
+        "size": "L",
+        "stock": 6
+      },
+      {
+        "id": "v-14-bk-xl",
+        "color": "Black",
+        "colorName": {
+          "ar": "رمادي/أسود",
+          "en": "Black"
+        },
+        "colorHex": "#131118",
+        "size": "XL",
+        "stock": 4
+      }
+    ],
+    "createdAt": "2026-01-25T09:00:00Z"
+  },
+  {
+    "id": "prod-15",
+    "slug": "flora-cream-leather-hand-purse",
+    "brand": "Flora",
+    "name": {
+      "ar": "حقيبة يد جلدية كريمية",
+      "en": "Leather Hand Purse"
+    },
+    "description": {
+      "ar": "حقيبة يد نسائية بلون كريمي مبطنة بحلي معدنية كلاسيكية.",
+      "en": "Quilted cream leather top-handle purse with polished metallic charm accent."
+    },
+    "additionalInfo": {
+      "ar": "مقابض علوية متينة مع حزام كروس إضافي.",
+      "en": "Structured top handles with protective base studs."
+    },
+    "categoryId": "bags",
+    "subcategorySlug": "leather-purses",
+    "price": 35,
+    "originalPrice": 45,
+    "images": [
+      "products/Flora - Leather Hand Purse.png"
+    ],
+    "tags": [
+      "women",
+      "bags"
+    ],
+    "rating": 4.8,
+    "reviewCount": 54,
+    "variants": [
+      {
+        "id": "v-15-yl-reg",
+        "color": "Yellow",
+        "colorName": {
+          "ar": "كريمي",
+          "en": "Cream"
+        },
+        "colorHex": "#E1D353",
+        "size": "Regular",
+        "stock": 9
+      },
+      {
+        "id": "v-15-bk-reg",
+        "color": "Black",
+        "colorName": {
+          "ar": "أسود",
+          "en": "Black"
+        },
+        "colorHex": "#131118",
+        "size": "Regular",
+        "stock": 5
+      }
+    ],
+    "createdAt": "2026-01-26T09:00:00Z"
+  },
+  {
+    "id": "prod-16",
+    "slug": "uneed-leather-minimalist-dress-belt",
+    "brand": "UNeed Leather",
+    "name": {
+      "ar": "حزام جلد إيطالي أسود كلاسيكي",
+      "en": "Minimalist Full-Grain Leather Belt"
+    },
+    "description": {
+      "ar": "حزام جلد طبيعي أسود بإبزيم معدني مصقول لإطلالة رسمية وكاجوال متكاملة.",
+      "en": "Supple full-grain black leather dress belt finished with a brushed gunmetal buckle."
+    },
+    "additionalInfo": {
+      "ar": "عرض 3.2 سم متين ومقاوم للتشقق مع 5 فتحات ضبط دقيقة.",
+      "en": "3.2cm strap width with five reinforced sizing perforations."
+    },
+    "categoryId": "belts",
+    "subcategorySlug": "leather-belts",
+    "price": 75,
+    "originalPrice": 95,
+    "images": [
+      "products/UNeed - Minimalist Leather Belt.png"
+    ],
+    "tags": [
+      "belts",
+      "men",
+      "accessories"
+    ],
+    "rating": 4.8,
+    "reviewCount": 41,
+    "variants": [
+      {
+        "id": "v-16-bk-m",
+        "color": "Black",
+        "colorName": {
+          "ar": "أسود",
+          "en": "Black"
+        },
+        "colorHex": "#131118",
+        "size": "M",
+        "stock": 14
+      },
+      {
+        "id": "v-16-bk-l",
+        "color": "Black",
+        "colorName": {
+          "ar": "أسود",
+          "en": "Black"
+        },
+        "colorHex": "#131118",
+        "size": "L",
+        "stock": 10
+      }
+    ],
+    "createdAt": "2025-12-15T09:00:00Z"
+  },
+  {
+    "id": "prod-17",
+    "slug": "chronos-steel-chronograph-watch",
+    "brand": "Chronos",
+    "name": {
+      "ar": "ساعة كرونوغراف فولاذية بمينا أسود",
+      "en": "Steel Chronograph Wristwatch"
+    },
+    "description": {
+      "ar": "ساعة يد رجالية بهيكل ستانلس ستيل مصقول وسوار جلد طبيعي فاخر.",
+      "en": "Brushed stainless steel chronograph watch with sapphire crystal and calfskin strap."
+    },
+    "additionalInfo": {
+      "ar": "مقاومة للماء حتى 50 متراً مع عقارب دقيقة وحركة كوارتز يابانية.",
+      "en": "50m water resistance with luminous hands and Japanese quartz movement."
+    },
+    "categoryId": "watches",
+    "subcategorySlug": "classic-watches",
+    "price": 240,
+    "originalPrice": 290,
+    "images": [
+      "products/UNeed - Steel Chronograph Watch.png"
+    ],
+    "tags": [
+      "watches",
+      "accessories",
+      "luxury"
+    ],
+    "rating": 4.9,
+    "reviewCount": 63,
+    "variants": [
+      {
+        "id": "v-17-bk-reg",
+        "color": "Black",
+        "colorName": {
+          "ar": "أسود فضي",
+          "en": "Black Steel"
+        },
+        "colorHex": "#131118",
+        "size": "Regular",
+        "stock": 9
+      },
+      {
+        "id": "v-17-or-reg",
+        "color": "Orange",
+        "colorName": {
+          "ar": "بني كلاسيكي",
+          "en": "Espresso Strap"
+        },
+        "colorHex": "#E1A053",
+        "size": "Regular",
+        "stock": 6
+      }
+    ],
+    "createdAt": "2025-12-16T09:00:00Z"
+  },
+  {
+    "id": "prod-18",
+    "slug": "soundcore-studio-anc-headphones",
+    "brand": "SoundCore",
+    "name": {
+      "ar": "سماعة رأس لاسلكية بعزل ضوضاء احترافي",
+      "en": "Studio ANC Wireless Headphones"
+    },
+    "description": {
+      "ar": "سماعة رأس لاسلكية بعزل ضوضاء نشط وبطارية تدوم حتى 50 ساعة من التشغيل.",
+      "en": "Over-ear acoustic headphones with hybrid active noise cancellation and 50-hour battery life."
+    },
+    "additionalInfo": {
+      "ar": "تدعم الشحن السريع USB-C ووسائد أذن مريحة للاستخدام الطويل.",
+      "en": "USB-C fast charging, multipoint Bluetooth 5.3, and memory-foam ear cushions."
+    },
+    "categoryId": "electronics-gadgets",
+    "subcategorySlug": "audio",
+    "price": 220,
+    "originalPrice": 280,
+    "images": [
+      "products/UNeed - Studio ANC Headphones.png"
+    ],
+    "tags": [
+      "electronics",
+      "audio",
+      "deals"
+    ],
+    "rating": 4.9,
+    "reviewCount": 94,
+    "isFeatured": false,
+    "isDeal": true,
+    "variants": [
+      {
+        "id": "v-18-bk-reg",
+        "color": "Black",
+        "colorName": {
+          "ar": "أسود مطفي",
+          "en": "Matte Black"
+        },
+        "colorHex": "#131118",
+        "size": "Regular",
+        "stock": 12
+      },
+      {
+        "id": "v-18-bl-reg",
+        "color": "Blue",
+        "colorName": {
+          "ar": "أزرق داكن",
+          "en": "Deep Slate"
+        },
+        "colorHex": "#5553E1",
+        "size": "Regular",
+        "stock": 7
+      }
+    ],
+    "createdAt": "2025-12-17T09:00:00Z"
+  },
+  {
+    "id": "prod-19",
+    "slug": "apex-titanium-amoled-smartwatch",
+    "brand": "Apex Tech",
+    "name": {
+      "ar": "ساعة ذكية تيتانيوم بشاشة AMOLED",
+      "en": "Titanium AMOLED Smart Watch Pro"
+    },
+    "description": {
+      "ar": "ساعة ذكية بإطار تيتانيوم متين وشاشة AMOLED ساطعة ومستشعرات لياقة دقيقة.",
+      "en": "Ultra-bright sapphire AMOLED smart watch with titanium bezel and health tracking."
+    },
+    "additionalInfo": {
+      "ar": "مقاومة للماء IP68 مع بطارية تدوم 14 يوماً ومكالمات بلوتوث.",
+      "en": "5ATM water resistance, 14-day battery autonomy, and Bluetooth voice calls."
+    },
+    "categoryId": "electronics-gadgets",
+    "subcategorySlug": "wearables",
+    "price": 320,
+    "originalPrice": 390,
+    "images": [
+      "products/UNeed - AMOLED Smart Watch.png"
+    ],
+    "tags": [
+      "electronics",
+      "wearables"
+    ],
+    "rating": 4.8,
+    "reviewCount": 78,
+    "variants": [
+      {
+        "id": "v-19-bk-reg",
+        "color": "Black",
+        "colorName": {
+          "ar": "تيتانيوم داكن",
+          "en": "Dark Titanium"
+        },
+        "colorHex": "#131118",
+        "size": "Regular",
+        "stock": 11
+      },
+      {
+        "id": "v-19-gr-reg",
+        "color": "Green",
+        "colorName": {
+          "ar": "أخضر رياضي",
+          "en": "Alpine Green"
+        },
+        "colorHex": "#A3D139",
+        "size": "Regular",
+        "stock": 4
+      }
+    ],
+    "createdAt": "2025-12-18T09:00:00Z"
+  },
+  {
+    "id": "prod-20",
+    "slug": "apple-macbook-pro-studio-workstation",
+    "brand": "Apple",
+    "name": {
+      "ar": "لابتوب ماك بوك برو استوديو",
+      "en": "MacBook Pro Studio Workstation"
+    },
+    "description": {
+      "ar": "كمبيوتر محمول بهيكل ألمنيوم متكامل وشاشة عالية الدقة للأعمال والإبداع.",
+      "en": "Precision-milled aluminum laptop built for demanding studio workflows and crisp clarity."
+    },
+    "additionalInfo": {
+      "ar": "لوحة مفاتيح كاملة الإضاءة مع منافذ Thunderbolt عالية السرعة.",
+      "en": "Backlit full-size keyboard, wide Force Touch trackpad, and high-speed ports."
+    },
+    "categoryId": "electronics-gadgets",
+    "subcategorySlug": "computing",
+    "price": 2150,
+    "originalPrice": 2400,
+    "images": [
+      "products/Apple - MacBook Pro Studio.png"
+    ],
+    "tags": [
+      "electronics",
+      "computing"
+    ],
+    "rating": 5,
+    "reviewCount": 108,
+    "variants": [
+      {
+        "id": "v-20-bk-reg",
+        "color": "Black",
+        "colorName": {
+          "ar": "فضي فلكي",
+          "en": "Space Silver"
+        },
+        "colorHex": "#131118",
+        "size": "Regular",
+        "stock": 5
+      },
+      {
+        "id": "v-20-bl-reg",
+        "color": "Blue",
+        "colorName": {
+          "ar": "رمادي أزرق",
+          "en": "Slate Blue"
+        },
+        "colorHex": "#5553E1",
+        "size": "Regular",
+        "stock": 3
+      }
+    ],
+    "createdAt": "2025-12-19T09:00:00Z"
+  },
+  {
+    "id": "prod-21",
+    "slug": "apple-wireless-magic-keyboard",
+    "brand": "Apple",
+    "name": {
+      "ar": "لوحة مفاتيح لاسلكية مدمجة",
+      "en": "Compact Wireless Aluminum Keyboard"
+    },
+    "description": {
+      "ar": "لوحة مفاتيح لاسلكية نحيفة بهيكل ألمنيوم وبطارية طويلة الأمد قابلة لإعادة الشحن.",
+      "en": "Ultra-slim rechargeable wireless keyboard with precision scissor-switch keys."
+    },
+    "additionalInfo": {
+      "ar": "تتصل بسلاسة عبر البلوتوث وتدعم أنظمة ماك وويندوز وآيباد.",
+      "en": "Dual wireless Bluetooth connectivity for desktop, tablet, and laptop setups."
+    },
+    "categoryId": "electronics-gadgets",
+    "subcategorySlug": "computing",
+    "price": 185,
+    "originalPrice": 220,
+    "images": [
+      "products/Apple - Wireless Magic Keyboard.png"
+    ],
+    "tags": [
+      "electronics",
+      "computing"
+    ],
+    "rating": 4.7,
+    "reviewCount": 49,
+    "variants": [
+      {
+        "id": "v-21-bk-reg",
+        "color": "Black",
+        "colorName": {
+          "ar": "فضي أبيض",
+          "en": "Silver White"
+        },
+        "colorHex": "#131118",
+        "size": "Regular",
+        "stock": 15
+      }
+    ],
+    "createdAt": "2025-12-20T09:00:00Z"
+  },
+  {
+    "id": "prod-22",
+    "slug": "sony-playstation-5-console-bundle",
+    "brand": "Sony",
+    "name": {
+      "ar": "جهاز ألعاب بلايستيشن 5 مع يد تحكم",
+      "en": "PlayStation 5 Console & Controller"
+    },
+    "description": {
+      "ar": "جهاز ألعاب جيل حديث بدقة 4K وسرعة تحميل فائقة SSD مع يد تحكم DualSense.",
+      "en": "Next-generation 4K gaming console paired with haptic DualSense wireless controller."
+    },
+    "additionalInfo": {
+      "ar": "يدعم ألعاب 120 إطاراً والصوت ثلاثي الأبعاد مع ضمان رسمي.",
+      "en": "Ultra-high speed SSD, Tempest 3D AudioTech, and bundled wireless controller."
+    },
+    "categoryId": "electronics-gadgets",
+    "subcategorySlug": "gaming",
+    "price": 1890,
+    "originalPrice": 2150,
+    "images": [
+      "products/Sony - PlayStation 5 Console.png"
+    ],
+    "tags": [
+      "electronics",
+      "gaming"
+    ],
+    "rating": 4.9,
+    "reviewCount": 146,
+    "variants": [
+      {
+        "id": "v-22-bk-reg",
+        "color": "Black",
+        "colorName": {
+          "ar": "أبيض وأسود",
+          "en": "Two-Tone Matte"
+        },
+        "colorHex": "#131118",
+        "size": "Regular",
+        "stock": 8
+      }
+    ],
+    "createdAt": "2025-12-21T09:00:00Z"
+  },
+  {
+    "id": "prod-23",
+    "slug": "sony-dualsense-wireless-controller",
+    "brand": "Sony",
+    "name": {
+      "ar": "يد تحكم لاسلكية DualSense",
+      "en": "DualSense Haptic Wireless Controller"
+    },
+    "description": {
+      "ar": "ذراع تحكم لاسلكية باستجابة لمسية دقيقة ومشغلات تفاعلية متكيفة.",
+      "en": "Ergonomic wireless controller with adaptive triggers and immersive haptic feedback."
+    },
+    "additionalInfo": {
+      "ar": "ميكروفون مدمج ومنفذ شحن USB-C مع بطارية مدمجة.",
+      "en": "Built-in acoustic microphone array, Create button, and USB-C charging."
+    },
+    "categoryId": "electronics-gadgets",
+    "subcategorySlug": "gaming",
+    "price": 245,
+    "originalPrice": 295,
+    "images": [
+      "products/Sony - DualSense Controller.png"
+    ],
+    "tags": [
+      "electronics",
+      "gaming"
+    ],
+    "rating": 4.8,
+    "reviewCount": 87,
+    "variants": [
+      {
+        "id": "v-23-bk-reg",
+        "color": "Black",
+        "colorName": {
+          "ar": "أبيض وأسود",
+          "en": "Standard White"
+        },
+        "colorHex": "#131118",
+        "size": "Regular",
+        "stock": 14
+      },
+      {
+        "id": "v-23-rd-reg",
+        "color": "Red",
+        "colorName": {
+          "ar": "أحمر كوزميك",
+          "en": "Crimson"
+        },
+        "colorHex": "#E15353",
+        "size": "Regular",
+        "stock": 6
+      }
+    ],
+    "createdAt": "2025-12-22T09:00:00Z"
+  },
+  {
+    "id": "prod-24",
+    "slug": "barista-pro-digital-espresso-maker",
+    "brand": "Barista Pro",
+    "name": {
+      "ar": "ماكينة إسبريسو احترافية 15 بار",
+      "en": "Barista Digital Espresso Maker"
+    },
+    "description": {
+      "ar": "ماكينة تحضير قهوة إسبريسو بضغط 15 بار وعصا تبخير حليب من الفولاذ المقاوم للصدأ.",
+      "en": "15-bar matte black stainless espresso machine with precision thermal control and steam wand."
+    },
+    "additionalInfo": {
+      "ar": "خزان مياه قابل للإزالة بسعة 1.5 لتر مع بورتافلتر مزدوج.",
+      "en": "Removable 1.5L water reservoir, 58mm portafilter, and heated cup tray."
+    },
+    "categoryId": "home-appliances",
+    "subcategorySlug": "coffee-brewing",
+    "price": 540,
+    "originalPrice": 680,
+    "images": [
+      "products/UNeed - Digital Espresso Maker.png"
+    ],
+    "tags": [
+      "appliances",
+      "coffee",
+      "deals"
+    ],
+    "rating": 4.9,
+    "reviewCount": 92,
+    "isDeal": true,
+    "variants": [
+      {
+        "id": "v-24-bk-reg",
+        "color": "Black",
+        "colorName": {
+          "ar": "أسود مطفي",
+          "en": "Matte Black"
+        },
+        "colorHex": "#131118",
+        "size": "Regular",
+        "stock": 9
+      }
+    ],
+    "createdAt": "2025-12-23T09:00:00Z"
+  },
+  {
+    "id": "prod-25",
+    "slug": "pureair-smart-hepa-air-purifier",
+    "brand": "PureAir",
+    "name": {
+      "ar": "منقي هواء ذكي بفلتر HEPA H13",
+      "en": "Smart HEPA H13 Air Purifier"
+    },
+    "description": {
+      "ar": "منقي هواء 360 درجة يزيل 99.97% من الغبار والدخان والمواد المسببة للحساسية.",
+      "en": "360-degree true HEPA H13 room purifier engineered for desert dust and quiet sleep modes."
+    },
+    "additionalInfo": {
+      "ar": "يغطي حتى 55 متراً مربعاً بمستشعر جودة الهواء الفوري.",
+      "en": "Covers up to 55 sqm with whisper-quiet 22dB night operation."
+    },
+    "categoryId": "home-appliances",
+    "subcategorySlug": "air-care",
+    "price": 460,
+    "originalPrice": 550,
+    "images": [
+      "products/UNeed - Smart HEPA Air Purifier.png"
+    ],
+    "tags": [
+      "appliances",
+      "air-care"
+    ],
+    "rating": 4.8,
+    "reviewCount": 64,
+    "variants": [
+      {
+        "id": "v-25-bk-reg",
+        "color": "Black",
+        "colorName": {
+          "ar": "أبيض فضي",
+          "en": "Matte Silver"
+        },
+        "colorHex": "#131118",
+        "size": "Regular",
+        "stock": 10
+      },
+      {
+        "id": "v-25-gr-reg",
+        "color": "Green",
+        "colorName": {
+          "ar": "رمادي إيكو",
+          "en": "Eco Sage"
+        },
+        "colorHex": "#A3D139",
+        "size": "Regular",
+        "stock": 5
+      }
+    ],
+    "createdAt": "2025-12-24T09:00:00Z"
+  },
+  {
+    "id": "prod-26",
+    "slug": "chefmate-digital-basket-air-fryer",
+    "brand": "ChefMate",
+    "name": {
+      "ar": "قلاية هوائية رقمية 6 لتر",
+      "en": "Digital Basket Air Fryer 6L"
+    },
+    "description": {
+      "ar": "قلاية هوائية رقمية بتدوير حراري سريع لتحضير وجبات مقرمشة بأقل نسبة زيت.",
+      "en": "High-capacity 6L digital air fryer with crisp stainless touch controls and 8 presets."
+    },
+    "additionalInfo": {
+      "ar": "سلة غير لاصقة قابلة للتنظيف في غسالة الصحون بقدرة 1700 واط.",
+      "en": "Dishwasher-safe non-stick crisper basket and 1700W rapid convection heating."
+    },
+    "categoryId": "home-appliances",
+    "subcategorySlug": "kitchen-cooking",
+    "price": 290,
+    "originalPrice": 360,
+    "images": [
+      "products/UNeed - Digital Basket Air Fryer.png"
+    ],
+    "tags": [
+      "appliances",
+      "kitchen"
+    ],
+    "rating": 4.7,
+    "reviewCount": 73,
+    "variants": [
+      {
+        "id": "v-26-bk-reg",
+        "color": "Black",
+        "colorName": {
+          "ar": "أسود ستيل",
+          "en": "Obsidian Steel"
+        },
+        "colorHex": "#131118",
+        "size": "Regular",
+        "stock": 13
+      }
+    ],
+    "createdAt": "2025-12-25T09:00:00Z",
+    "isDeal": true
+  },
+  {
+    "id": "prod-27",
+    "slug": "autoclean-smart-robot-vacuum",
+    "brand": "AutoClean",
+    "name": {
+      "ar": "مكنسة روبوت ذكية بتخطيط ليزري",
+      "en": "Smart LiDAR Robot Vacuum"
+    },
+    "description": {
+      "ar": "مكنسة روبوت ذكية بتخطيط ليزري دقيق وقوة شفط عالية للأرضيات الصلبة والسجاد.",
+      "en": "Autonomous ultra-slim robot vacuum with LiDAR room mapping and automatic charging dock."
+    },
+    "additionalInfo": {
+      "ar": "تعمل لمدة 150 دقيقة متواصلة مع تحكم عبر الهاتف.",
+      "en": "3200Pa suction power, anti-tangle brush, and 150-minute runtime."
+    },
+    "categoryId": "home-appliances",
+    "subcategorySlug": "floor-care",
+    "price": 780,
+    "originalPrice": 940,
+    "images": [
+      "products/UNeed - Smart Robot Vacuum.png"
+    ],
+    "tags": [
+      "appliances",
+      "smart-home"
+    ],
+    "rating": 4.9,
+    "reviewCount": 58,
+    "variants": [
+      {
+        "id": "v-27-bk-reg",
+        "color": "Black",
+        "colorName": {
+          "ar": "أسود لامع",
+          "en": "Jet Black"
+        },
+        "colorHex": "#131118",
+        "size": "Regular",
+        "stock": 7
+      }
+    ],
+    "createdAt": "2025-12-26T09:00:00Z"
+  },
+  {
+    "id": "prod-28",
+    "slug": "dyson-high-velocity-airblade-dryer",
+    "brand": "Dyson",
+    "name": {
+      "ar": "مجفف أيدي فائق السرعة بفلتر HEPA",
+      "en": "High-Velocity HEPA Airblade Dryer"
+    },
+    "description": {
+      "ar": "مجفف أيدي عصري بفلتر HEPA مدمج وتقنية تدفق الهواء السريع للمنازل والمكاتب.",
+      "en": "Hygienic HEPA-filtered high-velocity hand dryer engineered in brushed metallic polycarbonate."
+    },
+    "additionalInfo": {
+      "ar": "تجفيف خلال 10 ثوانٍ بمحرك رقمي موفر للطاقة.",
+      "en": "10-second dry time with low-energy digital motor and sealed HEPA filtration."
+    },
+    "categoryId": "home-appliances",
+    "subcategorySlug": "air-care",
+    "price": 1250,
+    "originalPrice": 1450,
+    "images": [
+      "products/Dyson - Commercial Airblade Dryer.png"
+    ],
+    "tags": [
+      "appliances",
+      "air-care"
+    ],
+    "rating": 4.8,
+    "reviewCount": 31,
+    "variants": [
+      {
+        "id": "v-28-bk-reg",
+        "color": "Black",
+        "colorName": {
+          "ar": "رمادي معدني",
+          "en": "Metallic Grey"
+        },
+        "colorHex": "#131118",
+        "size": "Regular",
+        "stock": 4
+      }
+    ],
+    "createdAt": "2025-12-27T09:00:00Z"
+  },
+  {
+    "id": "prod-29",
+    "slug": "uneed-khaki-field-winter-jacket",
+    "brand": "UNeed Studio",
+    "name": {
+      "ar": "جاكيت كاكي قطني مبطن للشتاء",
+      "en": "Khaki Cotton Field Winter Jacket"
+    },
+    "description": {
+      "ar": "جاكيت شتوي من القطن المتين مبطن بالكامل بجيوب أمامية مزدوجة وياقة مرتفعة للحماية من برودة الشتاء.",
+      "en": "Structured heavyweight cotton field jacket with brushed thermal lining, stand collar, and utility chest pockets."
+    },
+    "additionalInfo": {
+      "ar": "نسيج قطني مضاد للرياح مع سحاب معدني متين وبطانة داخلية دافئة.",
+      "en": "100% brushed cotton twill shell, insulated interior lining, and snap storm placket."
+    },
+    "categoryId": "winter-wear",
+    "subcategorySlug": "winter-jackets",
+    "price": 295,
+    "originalPrice": 360,
+    "images": [
+      "products/UNeed - Khaki Field Winter Jacket.png"
+    ],
+    "tags": [
+      "winter",
+      "jacket",
+      "outerwear",
+      "men"
+    ],
+    "rating": 4.8,
+    "reviewCount": 42,
+    "isFeatured": false,
+    "isDeal": false,
+    "variants": [
+      {
+        "id": "v-29-or-m",
+        "color": "Orange",
+        "colorName": {
+          "ar": "كاكي رملي",
+          "en": "Khaki"
+        },
+        "colorHex": "#E1A053",
+        "size": "M",
+        "stock": 12
+      },
+      {
+        "id": "v-29-or-l",
+        "color": "Orange",
+        "colorName": {
+          "ar": "كاكي رملي",
+          "en": "Khaki"
+        },
+        "colorHex": "#E1A053",
+        "size": "L",
+        "stock": 9
+      },
+      {
+        "id": "v-29-bk-xl",
+        "color": "Black",
+        "colorName": {
+          "ar": "أسود",
+          "en": "Black"
+        },
+        "colorHex": "#131118",
+        "size": "XL",
+        "stock": 6
+      }
+    ],
+    "createdAt": "2025-12-11T09:00:00Z"
+  },
+  {
+    "id": "prod-30",
+    "slug": "uneed-insulated-winter-ski-coat",
+    "brand": "UNeed Studio",
+    "name": {
+      "ar": "معطف شتوي عازل مبطن بالفليس 3 في 1",
+      "en": "Insulated 3-in-1 Winter Ski Coat"
+    },
+    "description": {
+      "ar": "معطف شتوي مقاوم للماء والرياح مع بطانة فليس داخلية قابلة للإزالة وقبعة واقية للأجواء الباردة والرحلات.",
+      "en": "Windproof and water-repellent winter coat with a detachable polar fleece inner collar and sealed seams."
+    },
+    "additionalInfo": {
+      "ar": "طبقة خارجية عازلة للرطوبة مع أساور قابلة للتعديل وجيوب بسحابات محكمة.",
+      "en": "Weather-sealed nylon shell, adjustable cuffs, and internal insulated zip pockets."
+    },
+    "categoryId": "winter-wear",
+    "subcategorySlug": "winter-jackets",
+    "price": 380,
+    "originalPrice": 460,
+    "images": [
+      "products/UNeed - Insulated Winter Ski Coat.png"
+    ],
+    "tags": [
+      "winter",
+      "coat",
+      "snowboard",
+      "thermal"
+    ],
+    "rating": 4.9,
+    "reviewCount": 54,
+    "isFeatured": false,
+    "isDeal": false,
+    "variants": [
+      {
+        "id": "v-30-bl-s",
+        "color": "Blue",
+        "colorName": {
+          "ar": "أرجواني داكن",
+          "en": "Plum Indigo"
+        },
+        "colorHex": "#5553E1",
+        "size": "S",
+        "stock": 8
+      },
+      {
+        "id": "v-30-bl-m",
+        "color": "Blue",
+        "colorName": {
+          "ar": "أرجواني داكن",
+          "en": "Plum Indigo"
+        },
+        "colorHex": "#5553E1",
+        "size": "M",
+        "stock": 11
+      },
+      {
+        "id": "v-30-bk-l",
+        "color": "Black",
+        "colorName": {
+          "ar": "أسود",
+          "en": "Black"
+        },
+        "colorHex": "#131118",
+        "size": "L",
+        "stock": 7
+      }
+    ],
+    "createdAt": "2025-12-12T09:00:00Z"
+  },
+  {
+    "id": "prod-31",
+    "slug": "uneed-hooded-leather-moto-jacket",
+    "brand": "UNeed Atelier",
+    "name": {
+      "ar": "جاكيت موتو جلدي بقبعة قابلة للإزالة",
+      "en": "Hooded Leather Moto Jacket"
+    },
+    "description": {
+      "ar": "جاكيت موتو عصري بخطوط مخيطة بارزة وقبعة قطنية دافئة قابلة للفصل لمظهر شتوي أنيق ومريح.",
+      "en": "Tailored matte moto jacket with ribbed shoulder panels, front zip pockets, and a removable fleece drawstring hood."
+    },
+    "additionalInfo": {
+      "ar": "جلد صناعي فاخر سهل العناية مع بطانة شتوية ناعمة ومريحة.",
+      "en": "Supple polyurethane shell, quilted shoulder detailing, and brushed knit hood insert."
+    },
+    "categoryId": "winter-wear",
+    "subcategorySlug": "leather-jackets",
+    "price": 340,
+    "originalPrice": 420,
+    "images": [
+      "products/UNeed - Hooded Leather Moto Jacket.png"
+    ],
+    "tags": [
+      "winter",
+      "leather",
+      "moto",
+      "jacket"
+    ],
+    "rating": 4.8,
+    "reviewCount": 67,
+    "isFeatured": false,
+    "isDeal": false,
+    "variants": [
+      {
+        "id": "v-31-bk-s",
+        "color": "Black",
+        "colorName": {
+          "ar": "أسود فحمي",
+          "en": "Charcoal Black"
+        },
+        "colorHex": "#131118",
+        "size": "S",
+        "stock": 10
+      },
+      {
+        "id": "v-31-bk-m",
+        "color": "Black",
+        "colorName": {
+          "ar": "أسود فحمي",
+          "en": "Charcoal Black"
+        },
+        "colorHex": "#131118",
+        "size": "M",
+        "stock": 14
+      },
+      {
+        "id": "v-31-rd-l",
+        "color": "Red",
+        "colorName": {
+          "ar": "أحمر داكن",
+          "en": "Crimson"
+        },
+        "colorHex": "#E15353",
+        "size": "L",
+        "stock": 5
+      }
+    ],
+    "createdAt": "2025-12-13T09:00:00Z"
+  },
+  {
+    "id": "prod-32",
+    "slug": "uneed-navy-lined-trench-coat",
+    "brand": "UNeed Atelier",
+    "name": {
+      "ar": "معطف ترنش كحلي مبطن بتفاصيل مخططة",
+      "en": "Navy Striped-Lined Trench Coat"
+    },
+    "description": {
+      "ar": "معطف ترنش شتوي أنيق بقصة طويلة وخصر قابل للشد مع بطانة داخلية مخططة وتصميم كلاسيكي.",
+      "en": "Longline navy trench coat featuring an internal striped cotton lining, drawstring waist, and snap cuff tabs."
+    },
+    "additionalInfo": {
+      "ar": "نسيج مقاوم للمطر والرياح مع ياقة عالية وأكمام قابلة للطي.",
+      "en": "Water-resistant twill shell with breathable striped lining and convertible cuffs."
+    },
+    "categoryId": "winter-wear",
+    "subcategorySlug": "trench-coats",
+    "price": 320,
+    "originalPrice": 390,
+    "images": [
+      "products/UNeed - Navy Lined Trench Coat.png"
+    ],
+    "tags": [
+      "winter",
+      "coat",
+      "trench",
+      "women"
+    ],
+    "rating": 4.9,
+    "reviewCount": 49,
+    "isFeatured": false,
+    "isDeal": false,
+    "variants": [
+      {
+        "id": "v-32-bl-s",
+        "color": "Blue",
+        "colorName": {
+          "ar": "كحلي",
+          "en": "Navy"
+        },
+        "colorHex": "#5553E1",
+        "size": "S",
+        "stock": 9
+      },
+      {
+        "id": "v-32-bl-m",
+        "color": "Blue",
+        "colorName": {
+          "ar": "كحلي",
+          "en": "Navy"
+        },
+        "colorHex": "#5553E1",
+        "size": "M",
+        "stock": 11
+      },
+      {
+        "id": "v-32-bl-l",
+        "color": "Blue",
+        "colorName": {
+          "ar": "كحلي",
+          "en": "Navy"
+        },
+        "colorHex": "#5553E1",
+        "size": "L",
+        "stock": 7
+      }
+    ],
+    "createdAt": "2025-12-14T09:00:00Z"
+  }
+]

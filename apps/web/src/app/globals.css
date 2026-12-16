@@ -1,0 +1,261 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-heading: var(--font-latin), var(--font-arabic), system-ui, sans-serif;
+  --font-sans: var(--font-latin), var(--font-arabic), system-ui, sans-serif;
+  --font-arabic: var(--font-arabic);
+  --font-latin: var(--font-latin);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-surface-neutral: var(--surface-neutral);
+  --color-surface-tile: var(--surface-tile);
+  --color-surface-tile-hover: var(--surface-tile-hover);
+  --color-surface-subtle: var(--surface-subtle);
+  --color-accent-lime: var(--accent-lime);
+  --color-accent-magenta: var(--accent-magenta);
+
+  --color-status-success-bg: var(--status-success-bg);
+  --color-status-success-fg: var(--status-success-fg);
+  --color-status-success-dot: var(--status-success-dot);
+  --color-status-process-bg: var(--status-process-bg);
+  --color-status-process-fg: var(--status-process-fg);
+  --color-status-danger: var(--status-danger);
+
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  /* design.md pinned radius scale (8px primary controls) */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-2xl: 16px;
+  --radius-3xl: 20px;
+  --radius-4xl: 9999px;
+  --animate-marquee: marquee var(--duration) infinite linear;
+  --animate-marquee-vertical: marquee-vertical var(--duration) linear infinite;
+  @keyframes marquee {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(calc(-100% - var(--gap)));
+    }
+  }
+  @keyframes marquee-vertical {
+    from {
+      transform: translateY(0);
+    }
+    to {
+      transform: translateY(calc(-100% - var(--gap)));
+    }
+  }
+}
+
+:root {
+  /* Core design.md brand & surface tokens */
+  --background: #ffffff;
+  --foreground: #131118;
+  --card: #ffffff;
+  --card-foreground: #131118;
+  --popover: #ffffff;
+  --popover-foreground: #131118;
+  --primary: #131118;
+  --primary-foreground: #ffffff;
+  --secondary: #f3f3f3;
+  --secondary-foreground: #131118;
+  --muted: #f6f6f6;
+  --muted-foreground: #77757c;
+  --accent: #f3f3f3;
+  --accent-foreground: #131118;
+  --destructive: #ff7262;
+  --destructive-foreground: #ffffff;
+  --border: #e7e7e8;
+  --input: #131118;
+  --ring: #131118;
+
+  /* Extended UNeed surfaces & accents */
+  --surface-neutral: #f5f4f0;
+  --surface-tile: #f7f7f5;
+  --surface-tile-hover: #f0efe9;
+  --surface-subtle: #fafafa;
+  --accent-lime: #a3d139;
+  --accent-magenta: #b21589;
+
+  /* Semantic status badges from design.md §2.4 */
+  --status-success-bg: #ebfaeb;
+  --status-success-fg: #1e6b24;
+  --status-success-dot: #52d64f;
+  --status-process-bg: #fdf8eb;
+  --status-process-fg: #8a5b00;
+  --status-danger: #ff7262;
+
+  /* Unified monochrome + lime/magenta dashboard charts */
+  --chart-1: #131118;
+  --chart-2: #a3d139;
+  --chart-3: #575360;
+  --chart-4: #a29fa9;
+  --chart-5: #b21589;
+
+  --radius: 0.5rem;
+
+  /* Unified Overview.png Admin Sidebar re-themed to design.md */
+  --sidebar: #ffffff;
+  --sidebar-foreground: #575360;
+  --sidebar-primary: #131118;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #f3f3f3;
+  --sidebar-accent-foreground: #131118;
+  --sidebar-border: #e7e7e8;
+  --sidebar-ring: #131118;
+
+  /* Refined luxury deceleration easing */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+html[lang="ar"] body {
+  font-family: var(--font-arabic), var(--font-latin), system-ui, sans-serif;
+}
+
+html[lang="en"] body {
+  font-family: var(--font-latin), var(--font-arabic), system-ui, sans-serif;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes uneed-digit-roll {
+  from {
+    opacity: 0.35;
+    transform: translateY(-40%);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.uneed-digit-roll {
+  animation: uneed-digit-roll 320ms var(--ease-out);
+}
+
+/* Marquee edge fade masks (works in LTR & RTL seamlessly) */
+.uneed-marquee-mask {
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    #000 7%,
+    #000 93%,
+    transparent
+  );
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent,
+    #000 7%,
+    #000 93%,
+    transparent
+  );
+}
+
+/* Pointer-gated micro-interactions */
+.uneed-hover-card {
+  transition: transform 300ms var(--ease-out), border-color 300ms var(--ease-out),
+    box-shadow 300ms var(--ease-out);
+}
+
+.uneed-hover-zoom {
+  transition: transform 500ms var(--ease-out);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .uneed-hover-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.06);
+  }
+  .group:hover .uneed-hover-zoom {
+    transform: scale(1.04);
+  }
+  .uneed-hover-actions {
+    opacity: 0;
+  }
+  .group:hover .uneed-hover-actions,
+  .group:focus-within .uneed-hover-actions {
+    opacity: 1;
+  }
+  .uneed-hover-cta {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  .group:hover .uneed-hover-cta,
+  .group:focus-within .uneed-hover-cta {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

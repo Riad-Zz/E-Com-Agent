@@ -1,0 +1,42 @@
+[
+  {
+    "id": "notif-sara-1",
+    "userId": "user-sara",
+    "type": "order",
+    "title": { "ar": "تم تأكيد طلبك #UND-1042", "en": "Order #UND-1042 confirmed" },
+    "message": { "ar": "يتم تجهيز حقيبة اليد النسائية بنقشة مميزة حالياً.", "en": "Your Women Textured Handheld Bag is currently in processing." },
+    "timeLabel": { "ar": "منذ ساعتين", "en": "2 hours ago" },
+    "read": false,
+    "createdAt": "2026-02-10T14:20:00Z"
+  },
+  {
+    "id": "notif-sara-2",
+    "userId": "user-sara",
+    "type": "delivery",
+    "title": { "ar": "تم تسليم الطلب #UND-1041", "en": "Order #UND-1041 delivered" },
+    "message": { "ar": "وصلت شحنتك في حي العليا، الرياض بنجاح.", "en": "Your shipment to Al Olaya, Riyadh has been delivered." },
+    "timeLabel": { "ar": "منذ 6 أيام", "en": "6 days ago" },
+    "read": true,
+    "createdAt": "2026-02-04T15:05:00Z"
+  },
+  {
+    "id": "notif-sara-3",
+    "userId": "user-sara",
+    "type": "review",
+    "title": { "ar": "شكراً لمشاركة تقييمك", "en": "Thanks for sharing your review" },
+    "message": { "ar": "نُشر تقييمك لفستان البنات الوردي بنجاح.", "en": "Your feedback on Girls Pink Moana Printed Dress is live." },
+    "timeLabel": { "ar": "منذ أسبوع", "en": "1 week ago" },
+    "read": true,
+    "createdAt": "2026-02-01T12:15:00Z"
+  },
+  {
+    "id": "notif-sara-4",
+    "userId": "user-sara",
+    "type": "security",
+    "title": { "ar": "تنبيه أمان الحساب", "en": "Account security reminder" },
+    "message": { "ar": "يمكنك تفعيل المصادقة الثنائية من صفحة الإعدادات.", "en": "Enable Two-Factor Authentication anytime from Settings." },
+    "timeLabel": { "ar": "منذ أسبوعين", "en": "2 weeks ago" },
+    "read": true,
+    "createdAt": "2026-01-24T09:00:00Z"
+  }
+]

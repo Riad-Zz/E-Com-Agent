@@ -1,0 +1,65 @@
+[
+  {
+    "id": "addr-sara-1",
+    "userId": "user-sara",
+    "fullName": "سارة العتيبي",
+    "fullNameLocalized": { "ar": "سارة العتيبي", "en": "Sara Al-Otaibi" },
+    "phone": "+966 55 123 4567",
+    "building": "فيلا 14، الدور الأول",
+    "buildingLocalized": { "ar": "فيلا 14، الدور الأول", "en": "Villa 14, Ground Floor" },
+    "street": "طريق الملك فهد، حي العليا",
+    "streetLocalized": { "ar": "طريق الملك فهد، حي العليا", "en": "King Fahd Road, Al Olaya District" },
+    "city": "Riyadh",
+    "postalCode": "12211",
+    "region": "Riyadh Region",
+    "isDefault": true
+  },
+  {
+    "id": "addr-sara-2",
+    "userId": "user-sara",
+    "fullName": "سارة العتيبي (العمل)",
+    "fullNameLocalized": { "ar": "سارة العتيبي (العمل)", "en": "Sara Al-Otaibi (Work)" },
+    "phone": "+966 55 123 4567",
+    "building": "مكتب 8، برج التحلية",
+    "buildingLocalized": { "ar": "مكتب 8، برج التحلية", "en": "Office 8, Tahlia Tower" },
+    "street": "شارع الأمير محمد بن عبدالعزيز، حي الأندلس",
+    "streetLocalized": {
+      "ar": "شارع الأمير محمد بن عبدالعزيز، حي الأندلس",
+      "en": "Prince Mohammed Bin Abdulaziz St, Al Andalus"
+    },
+    "city": "Jeddah",
+    "postalCode": "23326",
+    "region": "Makkah Region",
+    "isDefault": false
+  },
+  {
+    "id": "addr-omar-1",
+    "userId": "user-omar",
+    "fullName": "عمر الغامدي",
+    "fullNameLocalized": { "ar": "عمر الغامدي", "en": "Omar Al-Ghamdi" },
+    "phone": "+966 54 222 8899",
+    "building": "شقة 22، مبنى 9",
+    "buildingLocalized": { "ar": "شقة 22، مبنى 9", "en": "Apt 22, Building 9" },
+    "street": "شارع صاري، حي الروضة",
+    "streetLocalized": { "ar": "شارع صاري، حي الروضة", "en": "Sari Street, Al Rawdah District" },
+    "city": "Jeddah",
+    "postalCode": "23434",
+    "region": "Makkah Region",
+    "isDefault": true
+  },
+  {
+    "id": "addr-admin-1",
+    "userId": "user-admin",
+    "fullName": "فيصل القحطاني",
+    "fullNameLocalized": { "ar": "فيصل القحطاني", "en": "Faisal Al-Qahtani" },
+    "phone": "+966 50 987 6543",
+    "building": "بناية 12",
+    "buildingLocalized": { "ar": "بناية 12", "en": "Building 12" },
+    "street": "طريق أنس بن مالك، حي الملقا",
+    "streetLocalized": { "ar": "طريق أنس بن مالك، حي الملقا", "en": "Anas Bin Malik Rd, Al Malqa District" },
+    "city": "Riyadh",
+    "postalCode": "13521",
+    "region": "Riyadh Region",
+    "isDefault": true
+  }
+]
