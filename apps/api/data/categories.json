@@ -1,0 +1,134 @@
+[
+  {
+    "id": "cat-men",
+    "slug": "men",
+    "name": { "ar": "أزياء رجالية", "en": "Men" },
+    "image": "categories/men.png",
+    "group": "Men",
+    "subcategories": [
+      { "slug": "t-shirts", "name": { "ar": "تيشيرتات", "en": "T-Shirts" } },
+      { "slug": "casual-shirts", "name": { "ar": "قمصان كاجوال", "en": "Casual Shirts" } },
+      { "slug": "formal-shirts", "name": { "ar": "قمصان رسمية", "en": "Formal Shirts" } },
+      { "slug": "jackets", "name": { "ar": "جاكيتات", "en": "Jackets" } },
+      { "slug": "blazers-coats", "name": { "ar": "بليزرات ومعاطف", "en": "Blazers & Coats" } }
+    ]
+  },
+  {
+    "id": "cat-women",
+    "slug": "women",
+    "name": { "ar": "أزياء نسائية", "en": "Women" },
+    "image": "categories/women.png",
+    "group": "Women",
+    "subcategories": [
+      { "slug": "kurtas-suits", "name": { "ar": "فساتين وبدلات", "en": "Kurtas & Suits" } },
+      { "slug": "sarees", "name": { "ar": "ساري", "en": "Sarees" } },
+      { "slug": "ethnic-wear", "name": { "ar": "أزياء تراثية", "en": "Ethnic Wear" } },
+      { "slug": "western-wear", "name": { "ar": "أزياء عصرية", "en": "Western Wear" } },
+      { "slug": "dresses", "name": { "ar": "فساتين سهرة", "en": "Dresses" } },
+      { "slug": "heels-sandals", "name": { "ar": "صنادل وكعب", "en": "Heels & Sandals" } }
+    ]
+  },
+  {
+    "id": "cat-kids",
+    "slug": "kids",
+    "name": { "ar": "أزياء أطفال", "en": "Kids" },
+    "image": "categories/kids.png",
+    "group": "Kids",
+    "subcategories": [
+      { "slug": "party-wear", "name": { "ar": "ملابس مناسبات", "en": "Party Wear" } },
+      { "slug": "kids-tshirts", "name": { "ar": "تيشيرتات أطفال", "en": "T-Shirts" } },
+      { "slug": "value-pack", "name": { "ar": "باقات التوفير", "en": "Value Pack" } }
+    ]
+  },
+  {
+    "id": "cat-bags",
+    "slug": "bags",
+    "name": { "ar": "حقائب", "en": "Bags" },
+    "image": "categories/bags.png",
+    "group": "Bags",
+    "subcategories": [
+      { "slug": "handheld-bags", "name": { "ar": "حقائب يد", "en": "Handheld Bags" } },
+      { "slug": "leather-purses", "name": { "ar": "حقائب جلدية", "en": "Leather Purses" } }
+    ]
+  },
+  {
+    "id": "cat-watches",
+    "slug": "watches",
+    "name": { "ar": "ساعات", "en": "Watches" },
+    "image": "categories/watches.png",
+    "group": "Watches",
+    "subcategories": [
+      { "slug": "classic-watches", "name": { "ar": "ساعات كلاسيكية", "en": "Classic Watches" } }
+    ]
+  },
+  {
+    "id": "cat-electronics",
+    "slug": "electronics-gadgets",
+    "name": { "ar": "إلكترونيات وأجهزة", "en": "Electronics & Gadgets" },
+    "image": "categories/electronics-gadgets.png",
+    "group": "Electronics",
+    "subcategories": [
+      { "slug": "audio", "name": { "ar": "سماعات وصوتيات", "en": "Audio & Headphones" } },
+      { "slug": "wearables", "name": { "ar": "ساعات ذكية", "en": "Smart Watches" } },
+      { "slug": "computing", "name": { "ar": "لابتوب ولوحات مفاتيح", "en": "Computing & Peripherals" } },
+      { "slug": "gaming", "name": { "ar": "أجهزة الألعاب", "en": "Gaming Consoles" } }
+    ]
+  },
+  {
+    "id": "cat-appliances",
+    "slug": "home-appliances",
+    "name": { "ar": "أجهزة منزلية", "en": "Home Appliances" },
+    "image": "categories/home-appliances.png",
+    "group": "Appliances",
+    "subcategories": [
+      { "slug": "coffee-brewing", "name": { "ar": "أجهزة القهوة", "en": "Espresso & Coffee" } },
+      { "slug": "air-care", "name": { "ar": "تنقية الهواء", "en": "Air & Hygiene Care" } },
+      { "slug": "kitchen-cooking", "name": { "ar": "أجهزة المطبخ", "en": "Kitchen Appliances" } },
+      { "slug": "floor-care", "name": { "ar": "العناية بالأرضيات", "en": "Smart Floor Care" } }
+    ]
+  },
+  {
+    "id": "cat-belts",
+    "slug": "belts",
+    "name": { "ar": "أحزمة", "en": "Belts" },
+    "image": "categories/belts.png",
+    "group": "Belts",
+    "subcategories": [
+      { "slug": "leather-belts", "name": { "ar": "أحزمة جلد", "en": "Leather Belts" } }
+    ]
+  },
+  {
+    "id": "cat-wallets",
+    "slug": "wallets",
+    "name": { "ar": "محافظ", "en": "Wallets" },
+    "image": "categories/wallets.png",
+    "group": "Wallets",
+    "subcategories": [
+      { "slug": "card-holders", "name": { "ar": "حافظات بطاقات", "en": "Card Holders" } }
+    ]
+  },
+  {
+    "id": "cat-accessories",
+    "slug": "accessories",
+    "name": { "ar": "إكسسوارات وأحذية", "en": "Accessories" },
+    "image": "categories/accessories.png",
+    "group": "Accessories",
+    "subcategories": [
+      { "slug": "casual-shoes", "name": { "ar": "أحذية كاجوال", "en": "Casual Shoes" } },
+      { "slug": "sports-shoes", "name": { "ar": "أحذية رياضية", "en": "Sports Shoes & Floaters" } }
+    ]
+  },
+  {
+    "id": "cat-winter",
+    "slug": "winter-wear",
+    "name": { "ar": "ملابس شتوية", "en": "Winter Wear" },
+    "image": "categories/winter-wear.png",
+    "group": "Winter Wear",
+    "subcategories": [
+      { "slug": "leather-jackets", "name": { "ar": "جاكيتات جلد", "en": "Leather Jackets" } },
+      { "slug": "blazers", "name": { "ar": "بليزرات", "en": "Blazers" } },
+      { "slug": "trench-coats", "name": { "ar": "معاطف وتـرنش", "en": "Trench & Overcoats" } },
+      { "slug": "winter-jackets", "name": { "ar": "جاكيتات شتوية", "en": "Winter & Ski Jackets" } }
+    ]
+  }
+]

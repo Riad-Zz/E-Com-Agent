@@ -1,0 +1,10 @@
+{
+  "currency": "SAR",
+  "deliveryCharge": 15,
+  "freeShippingThreshold": 150,
+  "coupons": [
+    { "code": "FLAT50", "type": "fixed", "value": 50, "minSubtotal": 120 },
+    { "code": "UNEED10", "type": "percent", "value": 10, "minSubtotal": 50 }
+  ],
+  "dealBannerEndsAt": "2026-12-31T23:59:59Z"
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "rev-01",
+    "productId": "prod-07",
+    "userId": "user-sara",
+    "authorName": "سارة العتيبي",
+    "authorNameLocalized": { "ar": "سارة العتيبي", "en": "Sara Al-Otaibi" },
+    "authorEmail": "sara@uneed.sa",
+    "avatar": "models/Login Model - Woman in Blue Beanie.jpg",
+    "rating": 5,
+    "title": "خامة ممتازة وتفصيل متقن",
+    "titleLocalized": { "ar": "خامة ممتازة وتفصيل متقن", "en": "Excellent fabric and clean stitching" },
+    "comment": "الفستان جميل جداً ومريح، وصل في الوقت المحدد بتغليف أنيق.",
+    "commentLocalized": {
+      "ar": "الفستان جميل جداً ومريح، وصل في الوقت المحدد بتغليف أنيق.",
+      "en": "Beautiful and comfortable dress, arrived on schedule with neat packaging."
+    },
+    "createdAt": "2026-02-01T12:00:00Z"
+  },
+  {
+    "id": "rev-02",
+    "productId": "prod-07",
+    "userId": "user-omar",
+    "authorName": "عمر الغامدي",
+    "authorNameLocalized": { "ar": "عمر الغامدي", "en": "Omar Al-Ghamdi" },
+    "authorEmail": "omar@uneed.sa",
+    "avatar": "models/Signup Model - Man in Camel Coat.jpg",
+    "rating": 5,
+    "title": "هدية رائعة وجودة عالية",
+    "titleLocalized": { "ar": "هدية رائعة وجودة عالية", "en": "Wonderful gift and great quality" },
+    "comment": "ابنتي أحبت الفستان كثيراً والمقاس مطابق تماماً للجدول.",
+    "commentLocalized": {
+      "ar": "ابنتي أحبت الفستان كثيراً والمقاس مطابق تماماً للجدول.",
+      "en": "My daughter loved the dress and the sizing matched the guide accurately."
+    },
+    "createdAt": "2026-02-04T15:20:00Z"
+  },
+  {
+    "id": "rev-03",
+    "productId": "prod-01",
+    "userId": "user-sara",
+    "authorName": "سارة العتيبي",
+    "authorNameLocalized": { "ar": "سارة العتيبي", "en": "Sara Al-Otaibi" },
+    "authorEmail": "sara@uneed.sa",
+    "avatar": "models/Login Model - Woman in Blue Beanie.jpg",
+    "rating": 5,
+    "title": "عملية وأنيقة جداً",
+    "titleLocalized": { "ar": "عملية وأنيقة جداً", "en": "Very practical and refined" },
+    "comment": "تتسع لجميع الأغراض اليومية وخامة الجلد ممتازة.",
+    "commentLocalized": {
+      "ar": "تتسع لجميع الأغراض اليومية وخامة الجلد ممتازة.",
+      "en": "Fits all daily essentials easily and the textured finish feels durable."
+    },
+    "createdAt": "2026-02-08T10:30:00Z"
+  }
+]

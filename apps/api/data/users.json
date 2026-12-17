@@ -1,0 +1,110 @@
+[
+  {
+    "id": "user-sara",
+    "firstName": "سارة",
+    "firstNameLocalized": { "ar": "سارة", "en": "Sara" },
+    "lastName": "العتيبي",
+    "lastNameLocalized": { "ar": "العتيبي", "en": "Al-Otaibi" },
+    "email": "sara@uneed.sa",
+    "phone": "+966 55 123 4567",
+    "avatar": "models/Login Model - Woman in Blue Beanie.jpg",
+    "addressSummary": "حي العليا، طريق الملك فهد، الرياض 12211",
+    "addressSummaryLocalized": {
+      "ar": "حي العليا، طريق الملك فهد، الرياض 12211",
+      "en": "Al Olaya District, King Fahd Road, Riyadh 12211"
+    },
+    "role": "User",
+    "restricted": false,
+    "password": "Password123!",
+    "settings": {
+      "language": "ar",
+      "appearance": "light",
+      "twoFactorEnabled": false,
+      "pushNotifications": true,
+      "desktopNotifications": true,
+      "emailNotifications": true
+    },
+    "createdAt": "2026-01-05T10:00:00Z"
+  },
+  {
+    "id": "user-admin",
+    "firstName": "فيصل",
+    "firstNameLocalized": { "ar": "فيصل", "en": "Faisal" },
+    "lastName": "القحطاني",
+    "lastNameLocalized": { "ar": "القحطاني", "en": "Al-Qahtani" },
+    "email": "admin@uneed.sa",
+    "phone": "+966 50 987 6543",
+    "avatar": "models/Signup Model - Man in Camel Coat.jpg",
+    "addressSummary": "حي الملقا، الرياض 13521",
+    "addressSummaryLocalized": {
+      "ar": "حي الملقا، الرياض 13521",
+      "en": "Al Malqa District, Riyadh 13521"
+    },
+    "role": "Admin",
+    "restricted": false,
+    "password": "AdminPassword123!",
+    "settings": {
+      "language": "ar",
+      "appearance": "light",
+      "twoFactorEnabled": false,
+      "pushNotifications": true,
+      "desktopNotifications": true,
+      "emailNotifications": true
+    },
+    "createdAt": "2026-01-01T08:00:00Z"
+  },
+  {
+    "id": "user-omar",
+    "firstName": "عمر",
+    "firstNameLocalized": { "ar": "عمر", "en": "Omar" },
+    "lastName": "الغامدي",
+    "lastNameLocalized": { "ar": "الغامدي", "en": "Al-Ghamdi" },
+    "email": "omar@uneed.sa",
+    "phone": "+966 54 222 8899",
+    "avatar": "models/Signup Model - Man in Camel Coat.jpg",
+    "addressSummary": "حي الروضة، جدة 23434",
+    "addressSummaryLocalized": {
+      "ar": "حي الروضة، جدة 23434",
+      "en": "Al Rawdah District, Jeddah 23434"
+    },
+    "role": "User",
+    "restricted": false,
+    "password": "Password123!",
+    "settings": {
+      "language": "ar",
+      "appearance": "light",
+      "twoFactorEnabled": true,
+      "pushNotifications": true,
+      "desktopNotifications": false,
+      "emailNotifications": true
+    },
+    "createdAt": "2026-01-09T11:30:00Z"
+  },
+  {
+    "id": "user-noura",
+    "firstName": "نورة",
+    "firstNameLocalized": { "ar": "نورة", "en": "Noura" },
+    "lastName": "الدوسري",
+    "lastNameLocalized": { "ar": "الدوسري", "en": "Al-Dosari" },
+    "email": "noura@uneed.sa",
+    "phone": "+966 56 777 3322",
+    "avatar": "models/Forgot Password Model - Woman in Yellow Dress.jpg",
+    "addressSummary": "حي الشاطئ، الدمام 32414",
+    "addressSummaryLocalized": {
+      "ar": "حي الشاطئ، الدمام 32414",
+      "en": "Al Shati District, Dammam 32414"
+    },
+    "role": "User",
+    "restricted": true,
+    "password": "Password123!",
+    "settings": {
+      "language": "en",
+      "appearance": "light",
+      "twoFactorEnabled": false,
+      "pushNotifications": false,
+      "desktopNotifications": false,
+      "emailNotifications": true
+    },
+    "createdAt": "2026-01-11T14:15:00Z"
+  }
+]

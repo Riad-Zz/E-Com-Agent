@@ -1,0 +1,26 @@
+[
+  {
+    "id": "card-sara-1",
+    "userId": "user-sara",
+    "brand": "Mada",
+    "last4": "4821",
+    "holderName": "SARA ALOTAIBI",
+    "expiry": "09/28"
+  },
+  {
+    "id": "card-sara-2",
+    "userId": "user-sara",
+    "brand": "Visa",
+    "last4": "5523",
+    "holderName": "SARA ALOTAIBI",
+    "expiry": "04/27"
+  },
+  {
+    "id": "card-omar-1",
+    "userId": "user-omar",
+    "brand": "Mastercard",
+    "last4": "9012",
+    "holderName": "OMAR ALGHAMDI",
+    "expiry": "11/28"
+  }
+]
