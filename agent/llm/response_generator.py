@@ -54,3 +54,71 @@ def generate_assistant_response(
         logger.exception(f"[ERROR] LLM generation failed: {exc}")
         raise
 
+
+def generate_cart_action_response(
+    question: str,
+    action_result: dict[str, Any],
+    model_manager: QwenModelManager | None = None,
+) -> str:
+    """Generate a grounded confirmation or failure reply from an executed cart tool result."""
+    if not action_result.get("success") or action_result.get("reason") == "capped":
+        return str(action_result.get("message") or "Unable to update your cart.")
+
+    product_name = str(action_result.get("product_name") or "the selected product")
+    quantity = int(action_result.get("quantity") or 1)
+    fallback = (
+        f"Done! I've added {quantity} x {product_name} to your cart."
+        if quantity > 1
+        else f"Done! I've added {product_name} to your cart."
+    )
+
+    if model_manager is None:
+        return fallback
+
+    color = action_result.get("color")
+    size = action_result.get("size")
+    variant_detail = f"{color} / {size}" if color and size else ""
+
+    messages = [
+        {
+            "role": "system",
+            "content": (
+                "You are a concise, friendly UNeed shopping assistant speaking directly to the customer. "
+                "The backend cart action has ALREADY succeeded. Write one short confirmation sentence "
+                "addressing the shopper as 'you' (never say 'the customer' or 'they'), stating the exact "
+                "product name and quantity added to 'your cart'. Do not invent prices or extra items."
+            ),
+        },
+        {
+            "role": "user",
+            "content": (
+                f"Customer message: {question}\n"
+                f"Confirmed backend result: added quantity={quantity}, "
+                f"product_name='{product_name}'"
+                + (f", option='{variant_detail}'" if variant_detail else "")
+                + "."
+            ),
+        },
+    ]
+
+    logger.info("[LLM] Generating cart action confirmation.")
+    try:
+        candidate = model_manager.generate_chat_completion(messages, max_new_tokens=60)
+    except Exception as exc:
+        logger.exception(f"[ERROR] Cart confirmation LLM generation failed: {exc}")
+        return fallback
+
+    cand_lower = candidate.lower()
+    if (
+        candidate
+        and product_name.lower() in cand_lower
+        and any(word in cand_lower for word in ("added", "cart", "in your"))
+        and not any(
+            third_person in cand_lower
+            for third_person in ("customer", "their cart", "the user", "they ")
+        )
+        and (quantity == 1 or str(quantity) in cand_lower)
+    ):
+        return candidate
+    return fallback
+

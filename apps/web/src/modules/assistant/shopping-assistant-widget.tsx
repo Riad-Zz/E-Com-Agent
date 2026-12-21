@@ -24,9 +24,33 @@ import {
 } from "@/lib/assistant-api";
 import { cn } from "@/lib/cn";
 import { formatPrice } from "@/lib/formatters";
+import { useAuthStore } from "@/stores/use-auth-store";
 import { useCartStore } from "@/stores/use-cart-store";
 import { useLocaleStore } from "@/stores/use-locale-store";
 import type { Locale, ProductVariant } from "@/types/domain";
+
+const ASSISTANT_SESSION_STORAGE_KEY = "uneed_assistant_session_id";
+
+function getOrCreateAssistantSessionId(): string {
+  const fallbackId = `sess-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
+  if (typeof window === "undefined") {
+    return fallbackId;
+  }
+  try {
+    const existing = window.sessionStorage.getItem(ASSISTANT_SESSION_STORAGE_KEY);
+    if (existing && existing.trim()) {
+      return existing.trim();
+    }
+    const created =
+      typeof window.crypto?.randomUUID === "function"
+        ? window.crypto.randomUUID()
+        : fallbackId;
+    window.sessionStorage.setItem(ASSISTANT_SESSION_STORAGE_KEY, created);
+    return created;
+  } catch {
+    return fallbackId;
+  }
+}
 
 interface ChatMessage {
   id: string;
@@ -354,10 +378,13 @@ function AssistantProductCard({
 
 export function ShoppingAssistantWidget() {
   const locale = useLocaleStore((s) => s.locale);
+  const activeUserId = useAuthStore((s) => s.user?.id ?? null);
   const copy = COPY[locale];
+  const t = getDictionary(locale);
 
   const [isOpen, setIsOpen] = React.useState(false);
   const [input, setInput] = React.useState("");
+  const sessionIdRef = React.useRef<string>("");
   const [isLoading, setIsLoading] = React.useState(false);
   const [messages, setMessages] = React.useState<ChatMessage[]>([]);
 
@@ -422,9 +449,42 @@ export function ShoppingAssistantWidget() {
     abortControllerRef.current = controller;
 
     try {
+      if (!sessionIdRef.current) {
+        sessionIdRef.current = getOrCreateAssistantSessionId();
+      }
       const reply = await sendAssistantMessage(trimmed, {
         signal: controller.signal,
+        sessionId: sessionIdRef.current,
+        userId: activeUserId,
       });
+
+      if (
+        reply.action?.action === "add_to_cart" &&
+        reply.action.success &&
+        reply.action.quantity > 0
+      ) {
+        try {
+          if (activeUserId) {
+            await useCartStore.getState().hydrateForUser(activeUserId);
+          } else if (reply.action.product_id && reply.action.variant_id) {
+            await useCartStore.getState().addItem(
+              reply.action.product_id,
+              reply.action.variant_id,
+              reply.action.color ?? "",
+              reply.action.size ?? "",
+              reply.action.quantity
+            );
+          }
+          toast.success(
+            reply.action.reason === "capped"
+              ? reply.action.message
+              : t.home.addedToCart
+          );
+        } catch {
+          toast.error(copy.addError);
+        }
+      }
+
       setMessages((prev) => [
         ...prev,
         {
@@ -460,7 +520,15 @@ export function ShoppingAssistantWidget() {
       }
       setIsLoading(false);
     }
-  }, [copy.genericError, copy.networkError, input, isLoading]);
+  }, [
+    activeUserId,
+    copy.addError,
+    copy.genericError,
+    copy.networkError,
+    input,
+    isLoading,
+    t.home.addedToCart,
+  ]);
 
   const handleSubmit = (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();

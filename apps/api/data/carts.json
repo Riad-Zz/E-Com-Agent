@@ -7,5 +7,69 @@
       "size": "M",
       "quantity": 1
     }
+  ],
+  "guest:757eecc4-b954-4599-af38-805eb7e1233c": [
+    {
+      "productId": "prod-10",
+      "variantId": "v-10-bk-xl",
+      "color": "Black",
+      "size": "XL",
+      "quantity": 1
+    },
+    {
+      "productId": "prod-03",
+      "variantId": "v-03-bl-l",
+      "color": "Blue",
+      "size": "L",
+      "quantity": 1
+    }
+  ],
+  "guest:66a4d852-d46b-4f38-950c-2ff02ba2a989": [
+    {
+      "productId": "prod-03",
+      "variantId": "v-03-bl-l",
+      "color": "Blue",
+      "size": "L",
+      "quantity": 1
+    },
+    {
+      "productId": "prod-10",
+      "variantId": "v-10-bk-xl",
+      "color": "Black",
+      "size": "XL",
+      "quantity": 1
+    }
+  ],
+  "guest:d74e2b71-37c9-435c-af05-d776a9b56698": [
+    {
+      "productId": "prod-03",
+      "variantId": "v-03-bl-l",
+      "color": "Blue",
+      "size": "L",
+      "quantity": 1
+    },
+    {
+      "productId": "prod-14",
+      "variantId": "v-14-bk-xl",
+      "color": "Black",
+      "size": "XL",
+      "quantity": 1
+    }
+  ],
+  "guest:7403dcd7-16ce-440e-89d1-532921fd4ddd": [
+    {
+      "productId": "prod-03",
+      "variantId": "v-03-bl-l",
+      "color": "Blue",
+      "size": "L",
+      "quantity": 1
+    },
+    {
+      "productId": "prod-14",
+      "variantId": "v-14-bk-xl",
+      "color": "Black",
+      "size": "XL",
+      "quantity": 1
+    }
   ]
 }

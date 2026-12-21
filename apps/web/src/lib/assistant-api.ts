@@ -3,6 +3,21 @@ import type { ProductVariant } from "@/types/domain";
 
 export interface ChatApiRequest {
   message: string;
+  session_id?: string;
+  user_id?: string;
+}
+
+export interface ChatActionResult {
+  success: boolean;
+  action: string;
+  product_id?: string | null;
+  product_name?: string | null;
+  variant_id?: string | null;
+  color?: string | null;
+  size?: string | null;
+  quantity: number;
+  reason?: string | null;
+  message: string;
 }
 
 export interface ChatProductItem {
@@ -24,6 +39,7 @@ export interface ChatProductItem {
 export interface ChatApiResponse {
   response: string;
   products: ChatProductItem[];
+  action?: ChatActionResult | null;
 }
 
 export class AssistantApiError extends Error {
@@ -74,7 +90,11 @@ function extractErrorDetail(payload: unknown): string | null {
 
 export async function sendAssistantMessage(
   message: string,
-  options?: { signal?: AbortSignal }
+  options?: {
+    signal?: AbortSignal;
+    sessionId?: string;
+    userId?: string | null;
+  }
 ): Promise<ChatApiResponse> {
   const trimmed = message.trim();
   if (!trimmed) {
@@ -84,13 +104,19 @@ export async function sendAssistantMessage(
   const endpoint = `${getAssistantApiBaseUrl()}/chat`;
   let response: Response;
 
+  const payload: ChatApiRequest = {
+    message: trimmed,
+    ...(options?.sessionId ? { session_id: options.sessionId } : {}),
+    ...(options?.userId ? { user_id: options.userId } : {}),
+  };
+
   try {
     response = await fetch(endpoint, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
       },
-      body: JSON.stringify({ message: trimmed } satisfies ChatApiRequest),
+      body: JSON.stringify(payload),
       signal: options?.signal,
     });
   } catch (error) {
@@ -130,5 +156,6 @@ export async function sendAssistantMessage(
   return {
     response: parsed.response!,
     products: Array.isArray(parsed.products) ? parsed.products : [],
+    action: parsed.action ?? null,
   };
 }

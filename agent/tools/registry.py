@@ -4,6 +4,7 @@ from typing import Any
 
 from pydantic import BaseModel
 
+from agent.tools.cart_tools import AddToCartArgs, add_to_cart
 from agent.tools.product_tools import (
     GetProductDetailsArgs,
     SearchProductsArgs,
@@ -19,7 +20,7 @@ class ToolSpec:
     name: str
     description: str
     args_schema: type[BaseModel]
-    handler: Callable[..., list[dict[str, Any]]]
+    handler: Callable[..., Any]
 
 
 class ToolRegistry:
@@ -63,6 +64,17 @@ def create_default_tool_registry() -> ToolRegistry:
             ),
             args_schema=GetProductDetailsArgs,
             handler=get_product_details,
+        )
+    )
+    registry.register(
+        ToolSpec(
+            name="add_to_cart",
+            description=(
+                "Add a resolved product variant and quantity to the user's shopping cart "
+                "with live backend stock validation."
+            ),
+            args_schema=AddToCartArgs,
+            handler=add_to_cart,
         )
     )
     return registry

@@ -66,7 +66,11 @@ def chat(payload: ChatRequest, request: Request) -> ChatResponse:
         )
 
     try:
-        result = rag.answer_with_products(payload.message)
+        result = rag.answer_with_products(
+            payload.message,
+            session_id=payload.session_id,
+            user_id=payload.user_id,
+        )
     except ValueError as exc:
         raise HTTPException(
             status_code=status.HTTP_400_BAD_REQUEST,
@@ -82,4 +86,5 @@ def chat(payload: ChatRequest, request: Request) -> ChatResponse:
     return ChatResponse(
         response=result["response"],
         products=result["products"],
+        action=result.get("action"),
     )

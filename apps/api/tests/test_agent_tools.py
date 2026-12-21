@@ -1,7 +1,11 @@
+import json
 from pathlib import Path
+import shutil
 import tempfile
 import unittest
+from unittest.mock import patch
 
+from agent.conversation_context import ConversationContextStore
 from agent.llm.model import QwenModelManager
 from agent.logging.agent_logger import LOG_FILE
 from agent.orchestrator import AgentOrchestrator
@@ -13,6 +17,9 @@ from agent.retrieval.product_retriever import (
 from agent.retrieval.query_parser import parse_customer_query
 from agent.tools.executor import execute_tool
 from agent.tools.product_tools import GetProductDetailsArgs, SearchProductsArgs
+from apps.api.main import app
+from apps.api.services import cart_service, product_service
+from apps.api.tests.test_products import asgi_request
 
 
 class _StubModelManager:
@@ -145,6 +152,293 @@ class TestModularAgent(unittest.TestCase):
             with self.assertRaises(FileNotFoundError) as ctx:
                 manager.load()
             self.assertIn("download_models.py", str(ctx.exception))
+
+    def test_conversational_add_to_cart_flows_and_validation(self) -> None:
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp_dir = Path(tmpdir)
+            tmp_carts = tmp_dir / "carts.json"
+            shutil.copy2(cart_service.CARTS_DATA_PATH, tmp_carts)
+            tmp_products = tmp_dir / "products.json"
+            shutil.copy2(product_service.PRODUCTS_DATA_PATH, tmp_products)
+
+            store = ConversationContextStore()
+            orchestrator = AgentOrchestrator(
+                model_manager=_StubModelManager(),  # type: ignore[arg-type]
+                context_store=store,
+            )
+
+            # 1. Search keyboard -> add first result
+            search_kb = orchestrator.handle_message(
+                "Find me a wireless keyboard.",
+                session_id="s1",
+                products_path=tmp_products,
+                carts_path=tmp_carts,
+            )
+            self.assertEqual([p["id"] for p in search_kb["products"]], ["prod-21"])
+
+            add_first = orchestrator.handle_message(
+                "Add the first one to my cart.",
+                session_id="s1",
+                products_path=tmp_products,
+                carts_path=tmp_carts,
+            )
+            self.assertTrue(add_first["action"]["success"])
+            self.assertEqual(add_first["action"]["product_id"], "prod-21")
+            self.assertEqual(add_first["action"]["quantity"], 1)
+            self.assertIn("Compact Wireless Aluminum Keyboard", add_first["response"])
+            self.assertEqual(
+                cart_service.get_cart("guest:s1", carts_path=tmp_carts, products_path=tmp_products),
+                [
+                    {
+                        "productId": "prod-21",
+                        "variantId": "v-21-bk-reg",
+                        "color": "Black",
+                        "size": "Regular",
+                        "quantity": 1,
+                    }
+                ],
+            )
+
+            # 2. Search multiple products -> add second result ("Add the second one.")
+            search_wireless = orchestrator.handle_message(
+                "Show me wireless products",
+                session_id="s2",
+                products_path=tmp_products,
+                carts_path=tmp_carts,
+            )
+            self.assertEqual(
+                [p["id"] for p in search_wireless["products"][:2]],
+                ["prod-18", "prod-21"],
+            )
+            add_second = orchestrator.handle_message(
+                "Add the second one.",
+                session_id="s2",
+                products_path=tmp_products,
+                carts_path=tmp_carts,
+            )
+            self.assertTrue(add_second["action"]["success"])
+            self.assertEqual(add_second["action"]["product_id"], "prod-21")
+
+            # Also verify phrase "Put that keyboard in my cart." & "Add option 1 to my cart."
+            put_that = orchestrator.handle_message(
+                "Put that keyboard in my cart.",
+                session_id="s2",
+                products_path=tmp_products,
+                carts_path=tmp_carts,
+            )
+            self.assertTrue(put_that["action"]["success"])
+            self.assertEqual(put_that["action"]["product_id"], "prod-21")
+            self.assertEqual(
+                cart_service.get_cart("guest:s2", carts_path=tmp_carts, products_path=tmp_products)[0]["quantity"],
+                2,
+            )
+
+            # 3. Add two units of the first result ("Add two of the first one.")
+            orchestrator.handle_message(
+                "Find me a wireless keyboard.",
+                session_id="s3",
+                products_path=tmp_products,
+                carts_path=tmp_carts,
+            )
+            add_two = orchestrator.handle_message(
+                "Add two of the first one.",
+                session_id="s3",
+                products_path=tmp_products,
+                carts_path=tmp_carts,
+            )
+            self.assertTrue(add_two["action"]["success"])
+            self.assertEqual(add_two["action"]["quantity"], 2)
+            self.assertEqual(
+                cart_service.get_cart("guest:s3", carts_path=tmp_carts, products_path=tmp_products)[0]["quantity"],
+                2,
+            )
+
+            # 4. Explicit product ID ("Add prod-21 to my cart.")
+            add_explicit = orchestrator.handle_message(
+                "Add prod-21 to my cart.",
+                session_id="s4",
+                products_path=tmp_products,
+                carts_path=tmp_carts,
+            )
+            self.assertTrue(add_explicit["action"]["success"])
+            self.assertEqual(add_explicit["action"]["product_id"], "prod-21")
+
+            # 5. Ambiguous reference -> ask clarification without adding
+            orchestrator.handle_message(
+                "Any shoe available in the platform",
+                session_id="s5",
+                products_path=tmp_products,
+                carts_path=tmp_carts,
+            )
+            ambig = orchestrator.handle_message(
+                "Add that one to my cart.",
+                session_id="s5",
+                products_path=tmp_products,
+                carts_path=tmp_carts,
+            )
+            self.assertFalse(ambig["action"]["success"])
+            self.assertEqual(ambig["action"]["reason"], "clarification_required")
+            self.assertEqual(
+                cart_service.get_cart("guest:s5", carts_path=tmp_carts, products_path=tmp_products),
+                [],
+            )
+
+            # 6a. Out-of-stock variant (real catalog: prod-02 Blue / L has stock=0)
+            oos_variant = orchestrator.handle_message(
+                "Add Polo Collar T-Shirt Blue L to my cart.",
+                session_id="s6",
+                products_path=tmp_products,
+                carts_path=tmp_carts,
+            )
+            self.assertFalse(oos_variant["action"]["success"])
+            self.assertEqual(oos_variant["action"]["reason"], "out_of_stock")
+            self.assertIn("out of stock", oos_variant["response"].lower())
+
+            # 6b. Entire product out of stock in isolated temp copy
+            raw_catalog = json.loads(tmp_products.read_text(encoding="utf-8"))
+            for item in raw_catalog:
+                if item["id"] == "prod-21":
+                    for v in item["variants"]:
+                        v["stock"] = 0
+            tmp_oos_products = tmp_dir / "products_oos.json"
+            tmp_oos_products.write_text(json.dumps(raw_catalog), encoding="utf-8")
+
+            orchestrator.handle_message(
+                "Find me a wireless keyboard.",
+                session_id="s6b",
+                products_path=tmp_oos_products,
+                carts_path=tmp_carts,
+            )
+            oos_full = orchestrator.handle_message(
+                "Add the first one to my cart.",
+                session_id="s6b",
+                products_path=tmp_oos_products,
+                carts_path=tmp_carts,
+            )
+            self.assertFalse(oos_full["action"]["success"])
+            self.assertEqual(oos_full["action"]["reason"], "out_of_stock")
+
+            # 7. Multi-variant product requires variant choice before adding, then follow-up works
+            orchestrator.handle_message(
+                "Men Running Shoes",
+                session_id="s7",
+                products_path=tmp_products,
+                carts_path=tmp_carts,
+            )
+            needs_var = orchestrator.handle_message(
+                "Add the first one to my cart.",
+                session_id="s7",
+                products_path=tmp_products,
+                carts_path=tmp_carts,
+            )
+            self.assertFalse(needs_var["action"]["success"])
+            self.assertEqual(needs_var["action"]["reason"], "variant_required")
+            self.assertIn("Blue / L", needs_var["response"])
+            self.assertEqual(
+                cart_service.get_cart("guest:s7", carts_path=tmp_carts, products_path=tmp_products),
+                [],
+            )
+
+            picked_var = orchestrator.handle_message(
+                "Blue L",
+                session_id="s7",
+                products_path=tmp_products,
+                carts_path=tmp_carts,
+            )
+            self.assertTrue(picked_var["action"]["success"])
+            self.assertEqual(picked_var["action"]["product_id"], "prod-03")
+            self.assertEqual(picked_var["action"]["variant_id"], "v-03-bl-l")
+
+            # Same-session explicit switch to another named product (Polo Collar T-Shirt Blue L)
+            # must resolve to prod-02, not collide on variant letter 'L' with s7 shoe search.
+            other_oos = orchestrator.handle_message(
+                "Add Polo Collar T-Shirt Blue L to my cart.",
+                session_id="s7",
+                products_path=tmp_products,
+                carts_path=tmp_carts,
+            )
+            self.assertFalse(other_oos["action"]["success"])
+            self.assertEqual(other_oos["action"]["product_id"], "prod-02")
+            self.assertEqual(other_oos["action"]["reason"], "out_of_stock")
+
+            # 9. Session and user isolation: sess-b and user-ahmed cannot use sess-a / user-sara context
+            orchestrator.handle_message(
+                "Find me a wireless keyboard.",
+                session_id="isolated-a",
+                user_id="user-sara",
+                products_path=tmp_products,
+                carts_path=tmp_carts,
+            )
+            cross_session = orchestrator.handle_message(
+                "Add the first one to my cart.",
+                session_id="isolated-b",
+                user_id="user-sara",
+                products_path=tmp_products,
+                carts_path=tmp_carts,
+            )
+            self.assertFalse(cross_session["action"]["success"])
+            self.assertEqual(cross_session["action"]["reason"], "clarification_required")
+
+            cross_user = orchestrator.handle_message(
+                "Add the first one to my cart.",
+                session_id="isolated-a",
+                user_id="user-ahmed",
+                products_path=tmp_products,
+                carts_path=tmp_carts,
+            )
+            self.assertFalse(cross_user["action"]["success"])
+            self.assertEqual(cross_user["action"]["reason"], "clarification_required")
+
+    def test_http_chat_followup_updates_persisted_backend_cart(self) -> None:
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp_carts = Path(tmpdir) / "carts.json"
+            shutil.copy2(cart_service.CARTS_DATA_PATH, tmp_carts)
+
+            fake_rag = RAGService(eager_load=False)
+            fake_rag.orchestrator = AgentOrchestrator(
+                model_manager=_StubModelManager(),  # type: ignore[arg-type]
+                context_store=ConversationContextStore(),
+            )
+
+            prev_rag = getattr(app.state, "rag", None)
+            app.state.rag = fake_rag
+            try:
+                with patch.object(cart_service, "CARTS_DATA_PATH", tmp_carts):
+                    s1, search_res = asgi_request(
+                        "POST",
+                        "/chat",
+                        body={
+                            "message": "Find me a wireless keyboard.",
+                            "session_id": "http-sara-1",
+                            "user_id": "user-sara",
+                        },
+                    )
+                    self.assertEqual(s1, 200)
+                    self.assertEqual([p["id"] for p in search_res["products"]], ["prod-21"])
+
+                    s2, action_res = asgi_request(
+                        "POST",
+                        "/chat",
+                        body={
+                            "message": "Add option 1 to my cart.",
+                            "session_id": "http-sara-1",
+                            "user_id": "user-sara",
+                        },
+                    )
+                    self.assertEqual(s2, 200)
+                    self.assertTrue(action_res["action"]["success"])
+                    self.assertEqual(action_res["action"]["product_id"], "prod-21")
+
+                    s3, cart_res = asgi_request("GET", "/api/cart/user-sara")
+                    self.assertEqual(s3, 200)
+                    self.assertTrue(
+                        any(
+                            item["productId"] == "prod-21" and item["quantity"] == 1
+                            for item in cart_res["items"]
+                        )
+                    )
+            finally:
+                app.state.rag = prev_rag
 
 
 if __name__ == "__main__":

@@ -1,13 +1,22 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { ShoppingAssistantWidget } from "@/modules/assistant/shopping-assistant-widget";
+import { CartView } from "@/modules/cart/cart-view";
+import { useAuthStore } from "@/stores/use-auth-store";
 import { useCartStore } from "@/stores/use-cart-store";
 import { useLocaleStore } from "@/stores/use-locale-store";
+
+vi.mock("next/navigation", () => ({
+  useRouter: () => ({ push: vi.fn(), replace: vi.fn() }),
+  usePathname: () => "/cart",
+}));
 
 describe("AI Shopping Assistant: Product Cards, Add to Cart, Variants & Navigation", () => {
   beforeEach(() => {
     window.localStorage.clear();
+    window.sessionStorage.clear();
     useLocaleStore.setState({ locale: "en", dir: "ltr" });
+    useAuthStore.setState({ user: null, hydrated: true });
     useCartStore.setState({
       items: [],
       subtotal: 0,
@@ -338,5 +347,241 @@ describe("AI Shopping Assistant: Product Cards, Add to Cart, Variants & Navigati
     expect(
       document.querySelector('[data-slot="chat-product-list"]')
     ).not.toBeInTheDocument();
+  });
+
+  it("supports conversational follow-up add-to-cart, keeps persistent session_id, updates cart count, and renders on cart page", async () => {
+    const originalFetch = globalThis.fetch;
+    const chatPayloads: Array<Record<string, unknown>> = [];
+
+    vi.spyOn(globalThis, "fetch").mockImplementation(async (url, init) => {
+      const rawUrl = String(url);
+      if (rawUrl.endsWith("/chat")) {
+        const body = JSON.parse(String(init?.body ?? "{}")) as Record<string, unknown>;
+        chatPayloads.push(body);
+
+        if (chatPayloads.length === 1) {
+          return new Response(
+            JSON.stringify({
+              response: "I found the Compact Wireless Aluminum Keyboard.",
+              products: [
+                {
+                  id: "prod-21",
+                  slug: "apple-wireless-magic-keyboard",
+                  name: "Compact Wireless Aluminum Keyboard",
+                  price: 185,
+                  currency: "SAR",
+                  image: "products/Apple - Wireless Magic Keyboard.png",
+                  stock: 15,
+                  variants: [
+                    {
+                      id: "v-21-bk-reg",
+                      color: "Black",
+                      colorName: { ar: "أسود", en: "Black" },
+                      colorHex: "#131118",
+                      size: "Regular",
+                      stock: 15,
+                    },
+                  ],
+                },
+              ],
+              action: null,
+            }),
+            { status: 200, headers: { "Content-Type": "application/json" } }
+          );
+        }
+
+        return new Response(
+          JSON.stringify({
+            response: "Done! I've added Compact Wireless Aluminum Keyboard to your cart.",
+            products: [],
+            action: {
+              success: true,
+              action: "add_to_cart",
+              product_id: "prod-21",
+              product_name: "Compact Wireless Aluminum Keyboard",
+              variant_id: "v-21-bk-reg",
+              color: "Black",
+              size: "Regular",
+              quantity: 1,
+              reason: null,
+              message: "Product added to cart.",
+            },
+          }),
+          { status: 200, headers: { "Content-Type": "application/json" } }
+        );
+      }
+      return originalFetch(url, init);
+    });
+
+    render(<ShoppingAssistantWidget />);
+    fireEvent.click(
+      screen.getByRole("button", { name: /Open shopping assistant/i })
+    );
+
+    const input = screen.getByLabelText(/Message the shopping assistant/i);
+    fireEvent.change(input, { target: { value: "Find me a wireless keyboard." } });
+    fireEvent.click(screen.getByRole("button", { name: /Send message/i }));
+
+    await screen.findByText("Compact Wireless Aluminum Keyboard");
+
+    fireEvent.change(input, { target: { value: "Add the first one to my cart." } });
+    fireEvent.click(screen.getByRole("button", { name: /Send message/i }));
+
+    await screen.findByText(
+      /Done! I've added Compact Wireless Aluminum Keyboard to your cart\./i
+    );
+
+    expect(chatPayloads).toHaveLength(2);
+    expect(typeof chatPayloads[0].session_id).toBe("string");
+    expect(chatPayloads[1].session_id).toBe(chatPayloads[0].session_id);
+
+    await waitFor(() => {
+      expect(useCartStore.getState().items).toHaveLength(1);
+    });
+    expect(useCartStore.getState().items[0]).toMatchObject({
+      productId: "prod-21",
+      variantId: "v-21-bk-reg",
+      quantity: 1,
+    });
+
+    // CartView (/cart) reflects the added product directly
+    render(<CartView />);
+    expect(await screen.findByText(/Shopping Bag/i)).toBeInTheDocument();
+    await waitFor(() => {
+      expect(
+        screen.getAllByText(/Compact Wireless Aluminum Keyboard/i).length
+      ).toBeGreaterThanOrEqual(2);
+    });
+  });
+
+  it("hydrates signed-in user cart from backend after conversational add-to-cart action", async () => {
+    const originalFetch = globalThis.fetch;
+    useAuthStore.setState({
+      user: {
+        id: "user-sara",
+        firstName: "Sara",
+        lastName: "Al-Harbi",
+        email: "sara@example.com",
+        phone: "+966500000001",
+        password: "",
+        role: "User",
+        restricted: false,
+        settings: {
+          language: "en",
+          appearance: "light",
+          twoFactorEnabled: false,
+          pushNotifications: true,
+          desktopNotifications: false,
+          emailNotifications: true,
+        },
+        createdAt: "2026-01-01T00:00:00.000Z",
+      },
+      hydrated: true,
+    });
+    useCartStore.setState({
+      items: [],
+      subtotal: 0,
+      discountCode: "",
+      activeUserId: "user-sara",
+      hydrated: true,
+    });
+
+    const chatBodies: Array<Record<string, unknown>> = [];
+    vi.spyOn(globalThis, "fetch").mockImplementation(async (url, init) => {
+      const rawUrl = String(url);
+      if (rawUrl.endsWith("/chat")) {
+        chatBodies.push(JSON.parse(String(init?.body ?? "{}")) as Record<string, unknown>);
+        return new Response(
+          JSON.stringify({
+            response: "Done! I've added 2 x Compact Wireless Aluminum Keyboard to your cart.",
+            products: [],
+            action: {
+              success: true,
+              action: "add_to_cart",
+              product_id: "prod-21",
+              product_name: "Compact Wireless Aluminum Keyboard",
+              variant_id: "v-21-bk-reg",
+              color: "Black",
+              size: "Regular",
+              quantity: 2,
+              reason: null,
+              message: "Product added to cart.",
+            },
+          }),
+          { status: 200, headers: { "Content-Type": "application/json" } }
+        );
+      }
+      if (rawUrl.includes("/api/cart/user-sara")) {
+        return new Response(
+          JSON.stringify({
+            cartKey: "user-sara",
+            items: [
+              {
+                productId: "prod-21",
+                variantId: "v-21-bk-reg",
+                color: "Black",
+                size: "Regular",
+                quantity: 2,
+              },
+            ],
+          }),
+          { status: 200, headers: { "Content-Type": "application/json" } }
+        );
+      }
+      return originalFetch(url, init);
+    });
+
+    render(<ShoppingAssistantWidget />);
+    fireEvent.click(
+      screen.getByRole("button", { name: /Open shopping assistant/i })
+    );
+
+    const input = screen.getByLabelText(/Message the shopping assistant/i);
+    fireEvent.change(input, { target: { value: "Add two of prod-21 to my cart." } });
+    fireEvent.click(screen.getByRole("button", { name: /Send message/i }));
+
+    await screen.findByText(/added 2 x Compact Wireless Aluminum Keyboard/i);
+
+    expect(chatBodies[0].user_id).toBe("user-sara");
+    await waitFor(() => {
+      expect(useCartStore.getState().items).toHaveLength(1);
+      expect(useCartStore.getState().items[0].quantity).toBe(2);
+    });
+  });
+
+  it("does not mutate cart when follow-up action fails stock validation or needs clarification", async () => {
+    vi.spyOn(globalThis, "fetch").mockResolvedValueOnce(
+      new Response(
+        JSON.stringify({
+          response: "Sorry, Polo Collar T-Shirt (Blue / L) is currently out of stock.",
+          products: [],
+          action: {
+            success: false,
+            action: "add_to_cart",
+            product_id: "prod-02",
+            product_name: "Polo Collar T-Shirt",
+            variant_id: "v-02-bl-l",
+            quantity: 0,
+            reason: "out_of_stock",
+            message: "Sorry, Polo Collar T-Shirt (Blue / L) is currently out of stock.",
+          },
+        }),
+        { status: 200, headers: { "Content-Type": "application/json" } }
+      )
+    );
+
+    render(<ShoppingAssistantWidget />);
+    fireEvent.click(
+      screen.getByRole("button", { name: /Open shopping assistant/i })
+    );
+
+    const input = screen.getByLabelText(/Message the shopping assistant/i);
+    fireEvent.change(input, { target: { value: "Add Polo Collar T-Shirt Blue L to my cart." } });
+    fireEvent.click(screen.getByRole("button", { name: /Send message/i }));
+
+    expect(
+      await screen.findByText(/Blue \/ L.*out of stock/i)
+    ).toBeInTheDocument();
+    expect(useCartStore.getState().items).toHaveLength(0);
   });
 });

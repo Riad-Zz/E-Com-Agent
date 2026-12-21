@@ -5,6 +5,14 @@ class ChatRequest(BaseModel):
     """Request payload for the /chat endpoint."""
 
     message: str = Field(..., min_length=1, description="Customer question")
+    session_id: str | None = Field(
+        default=None,
+        description="Lightweight client chat session identifier.",
+    )
+    user_id: str | None = Field(
+        default=None,
+        description="Authenticated storefront user ID when signed in.",
+    )
 
     @field_validator("message")
     @classmethod
@@ -48,11 +56,27 @@ class ChatProductCardSchema(BaseModel):
     variants: list[ProductVariantSchema] = Field(default_factory=list)
 
 
+class ChatActionResultSchema(BaseModel):
+    """Structured result of a conversational agent action such as add_to_cart."""
+
+    success: bool
+    action: str
+    product_id: str | None = None
+    product_name: str | None = None
+    variant_id: str | None = None
+    color: str | None = None
+    size: str | None = None
+    quantity: int = Field(default=0, ge=0)
+    reason: str | None = None
+    message: str
+
+
 class ChatResponse(BaseModel):
     """Response payload for the /chat endpoint."""
 
     response: str
     products: list[ChatProductCardSchema] = Field(default_factory=list)
+    action: ChatActionResultSchema | None = None
 
 
 class ProductVariantCreateSchema(BaseModel):

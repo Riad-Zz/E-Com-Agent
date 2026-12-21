@@ -19,9 +19,18 @@ class RAGService:
         if eager_load:
             self.model_manager.load()
 
-    def answer_with_products(self, question: str) -> dict[str, Any]:
+    def answer_with_products(
+        self,
+        question: str,
+        session_id: str | None = None,
+        user_id: str | None = None,
+    ) -> dict[str, Any]:
         """Answer a customer question and return structured backend product cards."""
-        return self.orchestrator.handle_message(question)
+        return self.orchestrator.handle_message(
+            question,
+            session_id=session_id,
+            user_id=user_id,
+        )
 
     def answer_question(self, question: str) -> str:
         """Backward-compatible helper returning only the assistant text response."""
